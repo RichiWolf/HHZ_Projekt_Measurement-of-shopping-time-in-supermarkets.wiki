@@ -1,11 +1,11 @@
 ### Literaturquellen
 
-**Zeilhofer-Ficker (2015)**: Augmented Reality, München, GBI-Genios Deutsche Wirtschaftsdatenbank GmbH 
+**Zeilhofer-Ficker (2015)**: Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH 
 ***  
-**Seitz (2011)**: Augmented Reality im Marketing, Theoretische Fundierung und empirischer Vergleich zu anderen Marketinginstrumenten, o.O., GRIN Verlag   
+**Seitz (2011)**: Augmented Reality im Marketing, Theoretische Fundierung und empirischer Vergleich zu anderen Marketinginstrumenten, o.O.: GRIN Verlag   
 ***
-**Tönnis (2010)**: Augmented Reality, Einblick in die erweiterte Realität, Berlin/Heidelberg, Springer Verlag 
+**Tönnis (2010)**: Augmented Reality, Einblick in die erweiterte Realität, Berlin/Heidelberg: Springer Verlag 
 ***  
-**Barolli / Enokido (2018)**: Innovative Mobile and Internet Services in Ubiquitous Computing, Proceedings of the 11th International Conference on Innovative Mobile and Internet Services (IMIS – 2017), Tokyo, Springer International Publishing AG   
+**Barolli / Enokido (2018)**: Innovative Mobile and Internet Services in Ubiquitous Computing, Proceedings of the 11th International Conference on Innovative Mobile and Internet Services (IMIS – 2017), Tokyo: Springer International Publishing AG   
 ***
-**Furth (2011)**: Handbook of Augmented Reality, New York/Dordrecht/Heidelberg/London, Springer Science+Business Media   
+**Furth (2011)**: Handbook of Augmented Reality, New York/Dordrecht/Heidelberg/London: Springer Science+Business Media   
