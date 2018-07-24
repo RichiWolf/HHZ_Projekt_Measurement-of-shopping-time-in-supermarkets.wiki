@@ -18,4 +18,6 @@
 ***
 **Kistenich, Retscher (2006)**: [Vergleich von Systemen zur Positionsbestimmung und Navigation in Gebäuden](http://geodaesie.info/system/files/privat/zfv_2006_1_Retscher_Kistenich.pdf), n.a.
 ***
+**Knoblauch, Slomczyk (2014)**: [Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED-Beleuchtung](https://opus4.kobv.de/opus4-fhbrb/frontdoor/deliver/index/docId/853/file/140731_ELC_Paper_knobloch.pdf), Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED Beleuchtung. In 4. Elektronik lighting congress 2014 (pp. 1-4).
+***
 **Mietzner, Vandenhouten,Schultz (2014)**: [Neue Ansätze in der Indoor-Navigation – Echter Mehrwert für den stationären Handel?](https://www.researchgate.net/publication/273121255_Neue_Ansatze_in_der_Indoor-Navigation_-_Echter_Mehrwert_fur_den_stationaren_Handel), In Urbanes Leben—Urban Living—Forum GeoBau (Vol. 4, pp. 51-62)
