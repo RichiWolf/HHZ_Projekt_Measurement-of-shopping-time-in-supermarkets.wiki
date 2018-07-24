@@ -12,5 +12,7 @@
 
 ### Internetquellen 
 
-**Brummitt, Meyers, Krumm et al. (o. J)**: [EasyLiving: Technologies for Intelligent Environments ](https://courses.cs.washington.edu/courses/cse590es/00au/papers/brumitt2.pdf)
+**Brumitt, Meyers, Krumm et al. (o. J)**: [EasyLiving: Technologies for Intelligent Environments ](https://courses.cs.washington.edu/courses/cse590es/00au/papers/brumitt2.pdf)
+***
+**Brumitt, Harris, Krumm et al. (2000)**: Multi-Camera Multi-Person Tracking for EasyLiving, Third IEEE International Workshop on Visual Surveillance, July 1, 2000, Dublin, Ireland 
 ***
