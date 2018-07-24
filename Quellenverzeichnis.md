@@ -16,6 +16,8 @@
 ***
 **Brumitt, Harris, Krumm et al. (2000)**: [Multi-Camera Multi-Person Tracking for EasyLiving](https://www.researchgate.net/profile/Brian_Meyers/publication/3857263_Multi-camera_multi-person_tracking_for_EasyLiving/links/564f483b08aefe619b11ca4d/Multi-camera-multi-person-tracking-for-EasyLiving.pdf), Third IEEE International Workshop on Visual Surveillance, July 1, 2000, Dublin, Ireland 
 ***
+**Haller (2016)**: [Optische Datenübertragung aus der LED-Leuchte](https://www.elektroniknet.de/elektronik/optoelektronik/optische-datenuebertragung-aus-der-led-leuchte-131070.html), Fraunhofer-HHI
+***
 **Kistenich, Retscher (2006)**: [Vergleich von Systemen zur Positionsbestimmung und Navigation in Gebäuden](http://geodaesie.info/system/files/privat/zfv_2006_1_Retscher_Kistenich.pdf), n.a.
 ***
 **Knoblauch, Slomczyk (2014)**: [Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED-Beleuchtung](https://opus4.kobv.de/opus4-fhbrb/frontdoor/deliver/index/docId/853/file/140731_ELC_Paper_knobloch.pdf), Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED Beleuchtung. In 4. Elektronik lighting congress 2014 (pp. 1-4).
