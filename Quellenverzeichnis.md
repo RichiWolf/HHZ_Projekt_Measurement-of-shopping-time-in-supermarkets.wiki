@@ -11,3 +11,6 @@
 **Furth (2011)**: Handbook of Augmented Reality, New York/Dordrecht/Heidelberg/London: Springer Science+Business Media  
 
 ### Internetquellen 
+
+**Brummitt et al. (o. J)**: EasyLiving: Technologies for Intelligent Environments 
+https://courses.cs.washington.edu/courses/cse590es/00au/papers/brumitt2.pdf
