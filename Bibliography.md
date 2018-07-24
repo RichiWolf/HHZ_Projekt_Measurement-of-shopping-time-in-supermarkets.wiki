@@ -1,4 +1,4 @@
-### References of literature
+##References of literature
 
 **Zeilhofer-Ficker (2015)**: Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH 
 ***  
@@ -10,7 +10,7 @@
 ***
 **Furth (2011)**: Handbook of Augmented Reality, New York/Dordrecht/Heidelberg/London: Springer Science+Business Media  
 
-### References of internet
+##References of internet
 
 **Brumitt, Meyers, Krumm et al. (o. J)**: [EasyLiving: Technologies for Intelligent Environments ](https://courses.cs.washington.edu/courses/cse590es/00au/papers/brumitt2.pdf)
 ***
