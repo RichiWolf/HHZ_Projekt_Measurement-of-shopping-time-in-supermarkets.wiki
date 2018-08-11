@@ -28,10 +28,11 @@
 ***
 **Knoblauch, Slomczyk (2014)**: [Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED-Beleuchtung](https://opus4.kobv.de/opus4-fhbrb/frontdoor/deliver/index/docId/853/file/140731_ELC_Paper_knobloch.pdf), Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED Beleuchtung. In 4. Elektronik lighting congress 2014 (pp. 1-4).
 ***
-**Langer,  Vučić, Walewski (2011)**: [Zusatzfunktionen und Mehrwertdienste mit LEDBeleuchtung: Visible-Light Communications ](https://www.researchgate.net/publication/280733402_Zusatzfunktionen_und_Mehrwertdienste_mit_LED-Beleuchtung_Visible-Light_Communications), Conference: Conference: VDI BERICHTE, Volume: 2127, München
+**Langer,  Vučić, Walewski (2011)**: [Zusatzfunktionen und Mehrwertdienste mit LED-Beleuchtung: Visible-Light Communications ](https://www.researchgate.net/publication/280733402_Zusatzfunktionen_und_Mehrwertdienste_mit_LED-Beleuchtung_Visible-Light_Communications), Conference: Conference: VDI BERICHTE, Volume: 2127, München
 ***
 **Mietzner, Vandenhouten,Schultz (2014)**: [Neue Ansätze in der Indoor-Navigation – Echter Mehrwert für den stationären Handel?](https://www.researchgate.net/publication/273121255_Neue_Ansatze_in_der_Indoor-Navigation_-_Echter_Mehrwert_fur_den_stationaren_Handel), In Urbanes Leben—Urban Living—Forum GeoBau (Vol. 4, pp. 51-62)
 ***
 **Philips a (2018)**: [Orientierungshilfe im Innenraum für herausragenden Kundendienst](http://www.lighting.philips.de/projekte/referenzprojekte/einzelhandel-und-gastronomie/carrefour-lille), Access-Date: July 2018
+***
 **Philips b (2017)**: [  Geführt durch Licht von Philips Lighting zur Innenraum-Navigation Media Markt Kunden in den Niederlanden finden die Produkte schneller](https://www.signify.com/de-de/about/news/press-release-archive/2017/20170426-philips-lighting-store-guide-app-mediamarkt#)
 
