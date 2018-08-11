@@ -18,6 +18,8 @@
 ***
 **Fraunhofer-Institut a (2017)**: [Fraunhofer HHI schließt Projekt „Installation von VLC-Technologie auf der Insel Mainau“ erfolgreich ab](https://www.hhi.fraunhofer.de/presse-medien/nachrichten/archiv/2017/2017/fraunhofer-hhi-schliesst-projekt-installation-von-vlc-technologie-auf-der-insel-mainau-erfolgreich-ab.html)
 ***
+**Fraunhofer-Institut b (2017)**: [Schulraum in Stuttgart mit VLC-Technologie vom Fraunhofer HHI eröffnet](https://www.hhi.fraunhofer.de/presse-medien/nachrichten/archiv/2017/2017/schulraum-in-stuttgart-mit-vlc-technologie-vom-fraunhofer-hhi-eroeffnet.html)
+***
 **Haller (2016)**: [Optische Datenübertragung aus der LED-Leuchte](https://www.elektroniknet.de/elektronik/optoelektronik/optische-datenuebertragung-aus-der-led-leuchte-131070.html), Visible Light Communication (VLC) – brennpunkt: Ausgabe 12.06.2015
 ***
 **Kistenich, Retscher (2006)**: [Vergleich von Systemen zur Positionsbestimmung und Navigation in Gebäuden](http://geodaesie.info/system/files/privat/zfv_2006_1_Retscher_Kistenich.pdf), n.a.
