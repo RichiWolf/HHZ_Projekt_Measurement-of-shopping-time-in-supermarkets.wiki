@@ -1,5 +1,8 @@
 Welcome to the documentation of the project "Measurement of shopping time in supermarkets"!
+
+<p>
 <img src= "https://github.com/RichiWolf/HHZ_Projekt_Einkaufszeit/blob/master/tr_2016_01_rep_future_store_aufmacher.jpg" width="50%"> 
+<p>
 
 This project was brought to life by the annual project in cooporation with the retailer "Kaufland" in the study programme "Services Computing" of the HHZ. 
 
@@ -12,6 +15,12 @@ The context is the measurement of the shopping time for optimal staffing of cash
 The goal is to create a concept/system for recording purchasing duration (incl. recording in sub-sections of purchasing), to create a model for processing and interpreting the measured data, as well as use cases for using the information obtained, incl. integration into the processes of a supermarket
 
 ## Methods
+The methods will be as follows: 
+* Structured literature analysis
+* Preparation of possible use cases (business cases)
+* Selection of the required sensors
+* Development of a prototype in the Smart Retail Lab (Kaufland / HHZ)
+* Integration of the solution into the Kaufland test environment
 
 ## Results
 
