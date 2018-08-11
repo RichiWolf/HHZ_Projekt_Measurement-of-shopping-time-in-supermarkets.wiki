@@ -28,3 +28,11 @@ Creating a knowledge base for technologies and applications of purchasing time m
 
 ## Transfer
 Preparation of a scientific paper documenting the results of the project. Additional presentation of the project results at the HHZ project presentations and, if necessary, at a conference.
+
+## Project members
+
+* Alisa Bunte
+* Rabia Karatas
+* Regina Kehm
+* Isabel Schorm 
+* Richard Wolf
