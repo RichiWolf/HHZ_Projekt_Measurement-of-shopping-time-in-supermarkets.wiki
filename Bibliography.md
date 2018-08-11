@@ -20,7 +20,7 @@
 ***
 **Fraunhofer-Institut b (2017)**: [Schulraum in Stuttgart mit VLC-Technologie vom Fraunhofer HHI eröffnet](https://www.hhi.fraunhofer.de/presse-medien/nachrichten/archiv/2017/2017/schulraum-in-stuttgart-mit-vlc-technologie-vom-fraunhofer-hhi-eroeffnet.html)
 ***
-**Fraunhofer-Institut c (2018)**: [Aktuelle Projekte](https://www.hhi.fraunhofer.de/abteilungen/pn/forschungsgruppen/optische-metro-zugangs-und-inhausnetze/projekte.html)
+**Fraunhofer-Institut c (2018)**: [Aktuelle Projekte](https://www.hhi.fraunhofer.de/abteilungen/pn/forschungsgruppen/optische-metro-zugangs-und-inhausnetze/projekte.html), Access-Date: June 2018
 ***
 **Haller (2016)**: [Optische Datenübertragung aus der LED-Leuchte](https://www.elektroniknet.de/elektronik/optoelektronik/optische-datenuebertragung-aus-der-led-leuchte-131070.html), Visible Light Communication (VLC) – brennpunkt: Ausgabe 12.06.2015
 ***
@@ -29,3 +29,5 @@
 **Knoblauch, Slomczyk (2014)**: [Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED-Beleuchtung](https://opus4.kobv.de/opus4-fhbrb/frontdoor/deliver/index/docId/853/file/140731_ELC_Paper_knobloch.pdf), Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED Beleuchtung. In 4. Elektronik lighting congress 2014 (pp. 1-4).
 ***
 **Mietzner, Vandenhouten,Schultz (2014)**: [Neue Ansätze in der Indoor-Navigation – Echter Mehrwert für den stationären Handel?](https://www.researchgate.net/publication/273121255_Neue_Ansatze_in_der_Indoor-Navigation_-_Echter_Mehrwert_fur_den_stationaren_Handel), In Urbanes Leben—Urban Living—Forum GeoBau (Vol. 4, pp. 51-62)
+***
+**Philips a (2018)**: [Orientierungshilfe im Innenraum für herausragenden Kundendienst](http://www.lighting.philips.de/projekte/referenzprojekte/einzelhandel-und-gastronomie/carrefour-lille), Access-Date: July 2018
