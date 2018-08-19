@@ -16,6 +16,10 @@
 ***
 **Brumitt, Harris, Krumm et al. (2000)**: [Multi-Camera Multi-Person Tracking for EasyLiving](https://www.researchgate.net/profile/Brian_Meyers/publication/3857263_Multi-camera_multi-person_tracking_for_EasyLiving/links/564f483b08aefe619b11ca4d/Multi-camera-multi-person-tracking-for-EasyLiving.pdf), Third IEEE International Workshop on Visual Surveillance, July 1, 2000, Dublin, Ireland 
 ***
+
+** Fan, Sterling, Polonetsky (2014)**: [Understanding Beacons - a Guide to Beacon Technologies] (https://fpf.org/wp-content/uploads/Guide_To_Beacons_Final.pdf) 
+***
+
 **Fraunhofer-Institut a (2017)**: [Fraunhofer HHI schließt Projekt „Installation von VLC-Technologie auf der Insel Mainau“ erfolgreich ab](https://www.hhi.fraunhofer.de/presse-medien/nachrichten/archiv/2017/2017/fraunhofer-hhi-schliesst-projekt-installation-von-vlc-technologie-auf-der-insel-mainau-erfolgreich-ab.html)
 ***
 **Fraunhofer-Institut b (2017)**: [Schulraum in Stuttgart mit VLC-Technologie vom Fraunhofer HHI eröffnet](https://www.hhi.fraunhofer.de/presse-medien/nachrichten/archiv/2017/2017/schulraum-in-stuttgart-mit-vlc-technologie-vom-fraunhofer-hhi-eroeffnet.html)
