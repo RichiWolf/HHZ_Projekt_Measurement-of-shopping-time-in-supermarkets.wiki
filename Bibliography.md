@@ -29,7 +29,7 @@
 ***
 **Kistenich, Retscher (2006)**: [Vergleich von Systemen zur Positionsbestimmung und Navigation in Gebäuden](http://geodaesie.info/system/files/privat/zfv_2006_1_Retscher_Kistenich.pdf), n.a.
 ***
-**Knoblauch, Slomczyk (2014)**: [Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED-Beleuchtung](https://opus4.kobv.de/opus4-fhbrb/frontdoor/deliver/index/docId/853/file/140731_ELC_Paper_knobloch.pdf), Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED Beleuchtung. In 4. Elektronik lighting congress 2014 (pp. 1-4).
+**Knobloch, Slomczyk (2014)**: [Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED-Beleuchtung](https://opus4.kobv.de/opus4-fhbrb/frontdoor/deliver/index/docId/853/file/140731_ELC_Paper_knobloch.pdf), Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED Beleuchtung. In 4. Elektronik lighting congress 2014 (pp. 1-4).
 ***
 **Langer,  Vučić, Walewski (2011)**: [Zusatzfunktionen und Mehrwertdienste mit LED-Beleuchtung: Visible-Light Communications ](https://www.researchgate.net/publication/280733402_Zusatzfunktionen_und_Mehrwertdienste_mit_LED-Beleuchtung_Visible-Light_Communications), Conference: Conference: VDI BERICHTE, Volume: 2127, München
 ***
