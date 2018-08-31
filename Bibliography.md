@@ -42,5 +42,8 @@ Electronics and Instrumentation Engineering, Vol. 4, Issue 4, April 2015; Access
 ***
 **Philips b (2017)**: [Geführt durch Licht von Philips Lighting zur Innenraum-Navigation Media Markt Kunden in den Niederlanden finden die Produkte schneller](https://www.signify.com/de-de/about/news/press-release-archive/2017/20170426-philips-lighting-store-guide-app-mediamarkt#), Access-Date: July 14th 2018
 ***
+**Saini (2016)**:[Li-fi (Light Fidelity)-The Future Technology In Wireless Communication](https://www.akgec.in/journals/JCA/jan-Jun-2016.pdf), Journal of Computer Application, Volume 7, No. 1, January-June 2016
+Ajay Kumar Garg Engineering College, Ghaziabad, Access-Date: August 31th 2018
+***
 **Sharma, Raunak, Sanganal (o.J.)**: [Li-Fi Technology Transmission of data through light](http://www.ijcta.com/documents/volumes/vol5issue1/ijcta2014050121.pdf), Int.J.Computer Technology & Applications,Vol 5 (1),150-154; Access-Date: August 31th 2018
 ***
