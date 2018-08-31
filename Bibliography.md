@@ -12,7 +12,7 @@
 
 ## Internet
 
-**Brumitt, Meyers, Krumm et al. (o. J)**: [EasyLiving: Technologies for Intelligent Environments ](https://courses.cs.washington.edu/courses/cse590es/00au/papers/brumitt2.pdf)
+**Brumitt, Meyers, Krumm et al. (o. J.)**: [EasyLiving: Technologies for Intelligent Environments ](https://courses.cs.washington.edu/courses/cse590es/00au/papers/brumitt2.pdf)
 ***
 **Brumitt, Harris, Krumm et al. (2000)**: [Multi-Camera Multi-Person Tracking for EasyLiving](https://www.researchgate.net/profile/Brian_Meyers/publication/3857263_Multi-camera_multi-person_tracking_for_EasyLiving/links/564f483b08aefe619b11ca4d/Multi-camera-multi-person-tracking-for-EasyLiving.pdf), Third IEEE International Workshop on Visual Surveillance, July 1, 2000, Dublin, Ireland 
 ***
@@ -37,5 +37,6 @@
 ***
 **Philips a (2018)**: [Orientierungshilfe im Innenraum für herausragenden Kundendienst](http://www.lighting.philips.de/projekte/referenzprojekte/einzelhandel-und-gastronomie/carrefour-lille), Access-Date: July 14th 2018
 ***
-**Philips b (2017)**: [  Geführt durch Licht von Philips Lighting zur Innenraum-Navigation Media Markt Kunden in den Niederlanden finden die Produkte schneller](https://www.signify.com/de-de/about/news/press-release-archive/2017/20170426-philips-lighting-store-guide-app-mediamarkt#), Access-Date: July 14th 2018
-
+**Philips b (2017)**: [Geführt durch Licht von Philips Lighting zur Innenraum-Navigation Media Markt Kunden in den Niederlanden finden die Produkte schneller](https://www.signify.com/de-de/about/news/press-release-archive/2017/20170426-philips-lighting-store-guide-app-mediamarkt#), Access-Date: July 14th 2018
+***
+**Sharma, Raunak, Sanganal (o.J.)**: [Li-Fi Technology Transmission of data through light](http://www.ijcta.com/documents/volumes/vol5issue1/ijcta2014050121.pdf), Access-Date: August 31th 2018
