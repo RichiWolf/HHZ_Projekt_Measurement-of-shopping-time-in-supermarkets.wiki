@@ -35,8 +35,12 @@
 ***
 **Mietzner, Vandenhouten,Schultz (2014)**: [Neue Ansätze in der Indoor-Navigation – Echter Mehrwert für den stationären Handel?](https://www.researchgate.net/publication/273121255_Neue_Ansatze_in_der_Indoor-Navigation_-_Echter_Mehrwert_fur_den_stationaren_Handel), In Urbanes Leben—Urban Living—Forum GeoBau (Vol. 4, pp. 51-62), Access-Date: June 30th 2018
 ***
+**Omanakuttan et al. (2015)**: [Lifi: The Future Technology in Wireless Communication](https://www.ijareeie.com/upload/2015/april/44_8_LiFi.pdf), International Journal of Advanced Research in Electrical,
+Electronics and Instrumentation Engineering, Vol. 4, Issue 4, April 2015; Access-Date: August 31th 2018
+***
 **Philips a (2018)**: [Orientierungshilfe im Innenraum für herausragenden Kundendienst](http://www.lighting.philips.de/projekte/referenzprojekte/einzelhandel-und-gastronomie/carrefour-lille), Access-Date: July 14th 2018
 ***
 **Philips b (2017)**: [Geführt durch Licht von Philips Lighting zur Innenraum-Navigation Media Markt Kunden in den Niederlanden finden die Produkte schneller](https://www.signify.com/de-de/about/news/press-release-archive/2017/20170426-philips-lighting-store-guide-app-mediamarkt#), Access-Date: July 14th 2018
 ***
-**Sharma, Raunak, Sanganal (o.J.)**: [Li-Fi Technology Transmission of data through light](http://www.ijcta.com/documents/volumes/vol5issue1/ijcta2014050121.pdf), Access-Date: August 31th 2018
+**Sharma, Raunak, Sanganal (o.J.)**: [Li-Fi Technology Transmission of data through light](http://www.ijcta.com/documents/volumes/vol5issue1/ijcta2014050121.pdf), Int.J.Computer Technology & Applications,Vol 5 (1),150-154; Access-Date: August 31th 2018
+***
