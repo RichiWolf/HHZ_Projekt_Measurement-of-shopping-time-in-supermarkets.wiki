@@ -45,6 +45,9 @@ Electronics and Instrumentation Engineering, Vol. 4, Issue 4, April 2015; Access
 **Saini (2016)**:[Li-fi (Light Fidelity)-The Future Technology In Wireless Communication](https://www.akgec.in/journals/JCA/jan-Jun-2016.pdf), Journal of Computer Application, Volume 7, No. 1, January-June 2016
 Ajay Kumar Garg Engineering College, Ghaziabad, Access-Date: August 31th 2018
 ***
+**Sanam, Srikanth, Sathis (2017)**: [A Study on Li-Fi Technology and Challenges in Connecting Devices](http://www.ijircce.com/upload/2017/march/141_A%20Study.pdf), International Journal of Innovative Research in Computer
+and Communication Engineering, Vol. 5, Issue 3, March 2017, Access-Date: September 4th 2018
+***
 **Sharma, Raunak, Sanganal (o.J.)**: [Li-Fi Technology Transmission of data through light](http://www.ijcta.com/documents/volumes/vol5issue1/ijcta2014050121.pdf), Int.J.Computer Technology & Applications,Vol 5 (1),150-154; Access-Date: August 31th 2018
 ***
 **Zahrani (2018)**: [New Trends in Wireless Communication: A Comparative Analysis and Study on Li-Fi and Wi-Fi Technology (Strength, Security, Privacy and the Future)](http://docsdrive.com/pdfs/knowledgia/ajaps/2018/1-8.pdf), College of Computer Science and Information Technology, King Faisal University, Al-Ahsa, Asian J. Applied Sci., 11 (1): 1-8, 2018, Access-Date: September 4th 2018
