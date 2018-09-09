@@ -12,6 +12,8 @@
 
 ## Internet
 
+**Bhut, Parmar, Mehta (2014)**: [LI-FI Technology – A Visible Light Communication](http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=6255288A5C0AB35BCC7CB2B93EA7B93F?doi=10.1.1.673.5033&rep=rep1&type=pdf), International Journal of Engineering Development and Research, Access-Date: September 2nd 2018
+***
 **Brumitt, Meyers, Krumm et al. (o. J.)**: [EasyLiving: Technologies for Intelligent Environments ](https://courses.cs.washington.edu/courses/cse590es/00au/papers/brumitt2.pdf)
 ***
 **Brumitt, Harris, Krumm et al. (2000)**: [Multi-Camera Multi-Person Tracking for EasyLiving](https://www.researchgate.net/profile/Brian_Meyers/publication/3857263_Multi-camera_multi-person_tracking_for_EasyLiving/links/564f483b08aefe619b11ca4d/Multi-camera-multi-person-tracking-for-EasyLiving.pdf), Third IEEE International Workshop on Visual Surveillance, July 1, 2000, Dublin, Ireland 
