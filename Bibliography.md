@@ -73,6 +73,8 @@ and Communication Engineering, Vol. 5, Issue 3, March 2017, Access-Date: Septemb
 ***
 **Smiley, Suzanne (2016)**: [Active RFID vs. Passive RFID: What’s the difference](https://blog.atlasrfidstore.com/active-rfid-vs-passive-rfid); Access-Date: August 30th 2018
 ***
+**Smiley, Suzanne (2015)**: [4 Companies Using RFID for Supply Chain Management]( https://blog.atlasrfidstore.com/4-companies-using-rfid-for-supply-chain-management); Access-Date: August 30th 2018
+***
 **Süßel (2014)**: [Beacon Kompendium – Am Anfang steht die Technik] 
 (https://www.mobile-zeitgeist.com/beacon-kompendium-am-anfang-steht-die-technik/?cookie-state-change=1535738089303), Access-Date: September 9th 2018
 ***
