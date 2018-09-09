@@ -14,6 +14,8 @@
 ***
 **Tönnis (2010)**: Augmented Reality, Einblick in die erweiterte Realität, Berlin/Heidelberg: Springer Verlag 
 *** 
+**Xiong, Zhoubing, et. al. (2013)**: Hybrid WSN and RFID indoor positioning and tracking system, EUROSIP Journal: Springer Open Journal, 2013
+***
 **Zeilhofer-Ficker (2015)**: Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH 
 
 ## Internet
