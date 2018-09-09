@@ -1,4 +1,6 @@
 ## Literature
+**Aguilar-Garcia, A., et al.(2015)**: Enhancing RFID indoor localization with cellular technologies, EUROSIP Journal: Springer Open Journal
+***
 **Altpeter (2017)**: Akzeptanz von Beacons für Location-based Advertising. Eine empirische Analyse aus konsumentenorientierter Sicht, Wiesbaden: Springer Verlag
 ***
 **Arnon (2015)**: Visible Light Communication: Cambridge University Press, 2015
