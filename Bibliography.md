@@ -1,5 +1,7 @@
 ## Literature
 
+**Arnon (2015)**: Visible Light Communication: Cambridge University Press, 2015
+***
 **Zeilhofer-Ficker (2015)**: Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH 
 ***  
 **Seitz (2011)**: Augmented Reality im Marketing, Theoretische Fundierung und empirischer Vergleich zu anderen Marketinginstrumenten, o.O.: GRIN Verlag   
