@@ -1,5 +1,5 @@
 ## Literature
-****Altpeter (2017)**: Akzeptanz von Beacons für Location-based Advertising. Eine empirische Analyse aus konsumentenorientierter Sicht, Wiesbaden: Springer Verlag
+***Altpeter (2017)**: Akzeptanz von Beacons für Location-based Advertising. Eine empirische Analyse aus konsumentenorientierter Sicht, Wiesbaden: Springer Verlag
 ***
 **Arnon (2015)**: Visible Light Communication: Cambridge University Press, 2015
 ***
