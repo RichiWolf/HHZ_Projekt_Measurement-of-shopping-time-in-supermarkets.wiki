@@ -63,8 +63,7 @@ and Communication Engineering, Vol. 5, Issue 3, March 2017, Access-Date: Septemb
 ***
 **Sharma, Raunak, Sanganal (o.J.)**: [Li-Fi Technology Transmission of data through light](http://www.ijcta.com/documents/volumes/vol5issue1/ijcta2014050121.pdf), Int.J.Computer Technology & Applications,Vol 5 (1),150-154; Access-Date: August 31th 2018
 ***
-**Smiley, Suzanne (2016)**: [Active RFID vs. Passive RFID: What’s the difference](https://blog.atlasrfidstore.com/active-rfid-vs-passive-rfid); Access-Date: August 30th 2018
-***
-**Süßel (2014)**: [Beacon Kompendium (1/5) – Am Anfang steht die Technik] (https://www.mobile-zeitgeist.com/beacon-kompendium-am-anfang-steht-die-technik/?cookie-state-change=1535738089303), Access-Date: September 9th 2018
+**Süßel (2014)**: [Beacon Kompendium – Am Anfang steht die Technik] 
+(https://www.mobile-zeitgeist.com/beacon-kompendium-am-anfang-steht-die-technik/?cookie-state-change=1535738089303), Access-Date: September 9th 2018
 ***
 **Zahrani (2018)**: [New Trends in Wireless Communication: A Comparative Analysis and Study on Li-Fi and Wi-Fi Technology (Strength, Security, Privacy and the Future)](http://docsdrive.com/pdfs/knowledgia/ajaps/2018/1-8.pdf), College of Computer Science and Information Technology, King Faisal University, Al-Ahsa, Asian J. Applied Sci., 11 (1): 1-8, 2018, Access-Date: September 4th 2018
