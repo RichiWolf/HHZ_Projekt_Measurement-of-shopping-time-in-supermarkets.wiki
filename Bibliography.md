@@ -31,6 +31,9 @@
 ***
 **Fraunhofer-Institut c (2018)**: [Aktuelle Projekte](https://www.hhi.fraunhofer.de/abteilungen/pn/forschungsgruppen/optische-metro-zugangs-und-inhausnetze/projekte.html), Access-Date: June 23th 2018
 ***
+**GSMA (2014)**: [A Guide to Bluetooth Beacons]
+(https://www.gsma.com/digitalcommerce/wp-content/uploads/2013/10/A-guide-to-BLE-beacons-FINAL-18-Sept-14.pdf), Access-Date: September 9th 2018
+***
 **Haas (2013)**: [High-speed wireless networking using visible light](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.570.9789&rep=rep1&type=pdf), The University of Edinburgh, United Kingdom, Access-Date: September 2nd 2018
 ***
 **Haller (2016)**: [Optische Datenübertragung aus der LED-Leuchte](https://www.elektroniknet.de/elektronik/optoelektronik/optische-datenuebertragung-aus-der-led-leuchte-131070.html), Visible Light Communication (VLC) – brennpunkt: Ausgabe 12.06.2015
