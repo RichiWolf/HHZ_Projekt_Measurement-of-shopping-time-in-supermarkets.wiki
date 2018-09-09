@@ -74,6 +74,8 @@ and Communication Engineering, Vol. 5, Issue 3, March 2017, Access-Date: Septemb
 **Süßel (2014)**: [Beacon Kompendium – Am Anfang steht die Technik] 
 (https://www.mobile-zeitgeist.com/beacon-kompendium-am-anfang-steht-die-technik/?cookie-state-change=1535738089303), Access-Date: September 9th 2018
 ***
+** Swedberg, Claire (2015)**: [RFID Delivers Location-Based Data at Helsinki Mall]( http://www.rfidjournal.com/articles/view?12922); Access-Date: August 30th 2018
+***
 ** Tiemann, Claus-Peter (2007)**: [RFID im Supermarkt: Die Antenne von Kasse 4]( https://www.stern.de/digital/technik/rfid-im-supermarkt-die-antenne-von-kasse-4-3364106.html); Access-Date: June 16th 2018
 ***
 **Zahrani (2018)**: [New Trends in Wireless Communication: A Comparative Analysis and Study on Li-Fi and Wi-Fi Technology (Strength, Security, Privacy and the Future)](http://docsdrive.com/pdfs/knowledgia/ajaps/2018/1-8.pdf), College of Computer Science and Information Technology, King Faisal University, Al-Ahsa, Asian J. Applied Sci., 11 (1): 1-8, 2018, Access-Date: September 4th 2018
