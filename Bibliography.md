@@ -25,6 +25,8 @@
 ***
 **Fraunhofer-Institut c (2018)**: [Aktuelle Projekte](https://www.hhi.fraunhofer.de/abteilungen/pn/forschungsgruppen/optische-metro-zugangs-und-inhausnetze/projekte.html), Access-Date: June 23th 2018
 ***
+**Haas (2013)**: [High-speed wireless networking using visible light](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.570.9789&rep=rep1&type=pdf), The University of Edinburgh, United Kingdom, Access-Date: September 2nd 2018
+***
 **Haller (2016)**: [Optische Datenübertragung aus der LED-Leuchte](https://www.elektroniknet.de/elektronik/optoelektronik/optische-datenuebertragung-aus-der-led-leuchte-131070.html), Visible Light Communication (VLC) – brennpunkt: Ausgabe 12.06.2015
 ***
 **Kistenich, Retscher (2006)**: [Vergleich von Systemen zur Positionsbestimmung und Navigation in Gebäuden](http://geodaesie.info/system/files/privat/zfv_2006_1_Retscher_Kistenich.pdf), n.a.
