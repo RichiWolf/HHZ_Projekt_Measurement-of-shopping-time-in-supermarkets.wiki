@@ -49,6 +49,8 @@
 ***
 **Fraunhofer-Institut c (2018)**: [Aktuelle Projekte](https://www.hhi.fraunhofer.de/abteilungen/pn/forschungsgruppen/optische-metro-zugangs-und-inhausnetze/projekte.html), Access-Date: June 23th 2018
 ***
+**Gu, Lo, Member, et. al. (2009)**: [A Survey of Indoor Positioning Systems for Wireless Personal Networks] (https://www.csd.uoc.gr/~hy439/papers/gu2009pdf.pdf), Access-Date: September 9th 2018
+***
 **GSMA (2014)**: [A Guide to Bluetooth Beacons]
 (https://www.gsma.com/digitalcommerce/wp-content/uploads/2013/10/A-guide-to-BLE-beacons-FINAL-18-Sept-14.pdf), Access-Date: September 9th 2018
 ***
