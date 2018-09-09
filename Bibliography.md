@@ -1,26 +1,25 @@
 ## Literature
-**Aguilar-Garcia, A., et al. (2015)**: Enhancing RFID indoor localization with cellular technologies, EUROSIP Journal: Springer Open Journal, 2015
+**Aguilar-Garcia, A., et al. (2015)**: Enhancing RFID indoor localization with cellular technologies, EUROSIP Journal: Springer Open Journal
 ***
 **Altpeter (2017)**: Akzeptanz von Beacons für Location-based Advertising. Eine empirische Analyse aus konsumentenorientierter Sicht, Wiesbaden: Springer Verlag
 ***
 **Arnon (2015)**: Visible Light Communication: Cambridge University Press
 ***
-
 **Barolli / Enokido (2018)**: Innovative Mobile and Internet Services in Ubiquitous Computing, Proceedings of the 11th International Conference on Innovative Mobile and Internet Services (IMIS – 2017), Tokyo: Springer International Publishing AG 
 *** 
 **Furth (2011)**: Handbook of Augmented Reality, New York/Dordrecht/Heidelberg/London: Springer Science+Business Media 
 *** 
-**Jöst, Matthias Dr. (2013)**: Indoor Navigation – Wenn die GPS Signale ausbleiben, Heidelberg  mobil International GmbH, 2013
+**Jöst, Matthias Dr. (2013)**: Indoor Navigation – Wenn die GPS Signale ausbleiben, Heidelberg  mobil International GmbH
 ***
-**Julian, Mennenöh, et. al. (2010)**: Customer Touchpoints im stationären Einzelhandel – Potenzial von Pervasive Computing, Marketing Review St. Gallen, 2010 
+**Julian, Mennenöh, et. al. (2010)**: Customer Touchpoints im stationären Einzelhandel – Potenzial von Pervasive Computing, Marketing Review St. Gallen 
 ***
 **Seitz (2011)**: Augmented Reality im Marketing, Theoretische Fundierung und empirischer Vergleich zu anderen Marketinginstrumenten, o.O.: GRIN Verlag   
 ***
-**S.L. Ting, et. al. (2011)** : The Study on Using Passive RFID Tags for Indoor Positioning, Hongkong, 2011 
+**S.L. Ting, et. al. (2011)** : The Study on Using Passive RFID Tags for Indoor Positioning 
 ***
 **Tönnis (2010)**: Augmented Reality, Einblick in die erweiterte Realität, Berlin/Heidelberg: Springer Verlag 
 *** 
-**Xiong, Zhoubing, et. al. (2013)**: Hybrid WSN and RFID indoor positioning and tracking system, EUROSIP Journal: Springer Open Journal, 2013
+**Xiong, Zhoubing, et. al. (2013)**: Hybrid WSN and RFID indoor positioning and tracking system, EUROSIP Journal: Springer Open Journal
 ***
 **Zeilhofer-Ficker (2015)**: Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH 
 
@@ -34,7 +33,7 @@
 ***
 **Brumitt, Harris, Krumm et al. (2000)**: [Multi-Camera Multi-Person Tracking for EasyLiving](https://www.researchgate.net/profile/Brian_Meyers/publication/3857263_Multi-camera_multi-person_tracking_for_EasyLiving/links/564f483b08aefe619b11ca4d/Multi-camera-multi-person-tracking-for-EasyLiving.pdf), Third IEEE International Workshop on Visual Surveillance, July 1, 2000, Dublin, Ireland 
 ***
-** Davis, Ben (2014)**: [Five retailers using NFC and RFID to enhance shopping]( https://econsultancy.com/blog/65307-five-retailers-using-nfc-and-rfid-to-enhance-shopping-but-do-they-work); Access-Date: August 30th 2018
+**Davis, Ben (2014)**: [Five retailers using NFC and RFID to enhance shopping]( https://econsultancy.com/blog/65307-five-retailers-using-nfc-and-rfid-to-enhance-shopping-but-do-they-work); Access-Date: August 30th 2018
 ***
 **EURO I.D. (o.J.)**: [Wissenswertes zur RFID]( https://www.euroid.com/ueber-euroid/wissenswertes-zur-rfid/wissenswertes-zur-aktiven-rfid-technik/), EURO I.D. Identifikationssysteme GmbH & Co. KG ; Access-Date: August 20th 2018
 ***
@@ -58,7 +57,7 @@
 ***
 **Haller (2016)**: [Optische Datenübertragung aus der LED-Leuchte](https://www.elektroniknet.de/elektronik/optoelektronik/optische-datenuebertragung-aus-der-led-leuchte-131070.html), Visible Light Communication (VLC) – brennpunkt: Ausgabe 12.06.2015
 ***
-** Hunter, John Stanley (2018)**: [Eine Veränderung an der Kasse revolutioniert das Einkaufen — etwas Vergleichbares ist seit 40 Jahren nicht passiert]( https://www.businessinsider.de/aldi-lidl-rewe-and-co-eine-veraenderung-revolutioniert-das-einkaufen-2018-); Access-Date: July 20th 2018
+**Hunter, John Stanley (2018)**: [Eine Veränderung an der Kasse revolutioniert das Einkaufen — etwas Vergleichbares ist seit 40 Jahren nicht passiert]( https://www.businessinsider.de/aldi-lidl-rewe-and-co-eine-veraenderung-revolutioniert-das-einkaufen-2018-); Access-Date: July 20th 2018
 ***
 **Kistenich, Retscher (2006)**: [Vergleich von Systemen zur Positionsbestimmung und Navigation in Gebäuden](http://geodaesie.info/system/files/privat/zfv_2006_1_Retscher_Kistenich.pdf), n.a.
 ***
@@ -85,15 +84,15 @@ and Communication Engineering, Vol. 5, Issue 3, March 2017, Access-Date: Septemb
 ***
 **Sharma, Raunak, Sanganal (o.J.)**: [Li-Fi Technology Transmission of data through light](http://www.ijcta.com/documents/volumes/vol5issue1/ijcta2014050121.pdf), Int.J.Computer Technology & Applications,Vol 5 (1),150-154; Access-Date: August 31th 2018
 ***
-**Smiley, Suzanne (2016)**: [Active RFID vs. Passive RFID: What’s the difference](https://blog.atlasrfidstore.com/active-rfid-vs-passive-rfid); Access-Date: August 30th 2018
+**Smiley, Suzanne a (2016)**: [Active RFID vs. Passive RFID: What’s the difference](https://blog.atlasrfidstore.com/active-rfid-vs-passive-rfid); Access-Date: August 30th 2018
 ***
-**Smiley, Suzanne (2015)**: [4 Companies Using RFID for Supply Chain Management]( https://blog.atlasrfidstore.com/4-companies-using-rfid-for-supply-chain-management); Access-Date: August 30th 2018
+**Smiley, Suzanne b (2015)**: [4 Companies Using RFID for Supply Chain Management]( https://blog.atlasrfidstore.com/4-companies-using-rfid-for-supply-chain-management); Access-Date: August 30th 2018
 ***
 **Süßel (2014)**: [Beacon Kompendium – Am Anfang steht die Technik] 
 (https://www.mobile-zeitgeist.com/beacon-kompendium-am-anfang-steht-die-technik/?cookie-state-change=1535738089303), Access-Date: September 9th 2018
 ***
-** Swedberg, Claire (2015)**: [RFID Delivers Location-Based Data at Helsinki Mall]( http://www.rfidjournal.com/articles/view?12922); Access-Date: August 30th 2018
+**Swedberg, Claire (2015)**: [RFID Delivers Location-Based Data at Helsinki Mall]( http://www.rfidjournal.com/articles/view?12922); Access-Date: August 30th 2018
 ***
-** Tiemann, Claus-Peter (2007)**: [RFID im Supermarkt: Die Antenne von Kasse 4]( https://www.stern.de/digital/technik/rfid-im-supermarkt-die-antenne-von-kasse-4-3364106.html); Access-Date: June 16th 2018
+**Tiemann, Claus-Peter (2007)**: [RFID im Supermarkt: Die Antenne von Kasse 4]( https://www.stern.de/digital/technik/rfid-im-supermarkt-die-antenne-von-kasse-4-3364106.html); Access-Date: June 16th 2018
 ***
 **Zahrani (2018)**: [New Trends in Wireless Communication: A Comparative Analysis and Study on Li-Fi and Wi-Fi Technology (Strength, Security, Privacy and the Future)](http://docsdrive.com/pdfs/knowledgia/ajaps/2018/1-8.pdf), College of Computer Science and Information Technology, King Faisal University, Al-Ahsa, Asian J. Applied Sci., 11 (1): 1-8, 2018, Access-Date: September 4th 2018
