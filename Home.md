@@ -19,12 +19,12 @@ The methods will be as follows:
 * Structured literature analysis
 * Preparation of possible use cases (business cases)
 * Selection of the required sensors
-* Development of a prototype in the Smart Retail Lab (Kaufland / HHZ)
-* Integration of the solution into the Kaufland test environment
+* Development of a prototype in the Smart Retail Lab 
+* Integration of the solution into the retailer test environment
 
 ## Results
 
-The results are creating a knowledge base for technologies and applications of purchasing time measurement as well as a documentation and possible prototype development as to how the purchase time measurement could be carried out in a Kaufland store. Additionally there is a pronunciation of an instruction/recommendation.
+The results are creating a knowledge base for technologies and applications of purchasing time measurement as well as a documentation and possible prototype development as to how the purchase time measurement could be carried out in a retailer store. Additionally there is a pronunciation of an instruction/recommendation.
 
 ## Transfer
 Preparation of a scientific paper documenting the results of the project. Additional presentation of the project results at the HHZ project presentations and, if necessary, at a conference.
