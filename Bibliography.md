@@ -22,6 +22,8 @@
 ***
 **Brumitt, Harris, Krumm et al. (2000)**: [Multi-Camera Multi-Person Tracking for EasyLiving](https://www.researchgate.net/profile/Brian_Meyers/publication/3857263_Multi-camera_multi-person_tracking_for_EasyLiving/links/564f483b08aefe619b11ca4d/Multi-camera-multi-person-tracking-for-EasyLiving.pdf), Third IEEE International Workshop on Visual Surveillance, July 1, 2000, Dublin, Ireland 
 ***
+**EURO I.D. (o.J.)**: [Wissenswertes zur RFID]( https://www.euroid.com/ueber-euroid/wissenswertes-zur-rfid/wissenswertes-zur-aktiven-rfid-technik/), EURO I.D. Identifikationssysteme GmbH & Co. KG ; Access-Date: August 20th 2018
+***
 **Fan, Li, Luo (2017)**: [Indoor Positioning Systems Based on Visible Light Communication: State of the Art](https://www.researchgate.net/publication/319258577_Indoor_Positioning_Systems_Based_on_Visible_Light_Communication_State_of_the_Art), IEEE Communications Surveys & Tutorials, Access-Date: September 9th 2018
 ***
 **Fan, Sterling, Polonetsky (2014)**: [Understanding Beacons - A Guide to Beacon Technologies]
