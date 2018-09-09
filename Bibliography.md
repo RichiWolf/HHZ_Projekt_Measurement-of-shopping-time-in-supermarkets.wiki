@@ -10,12 +10,16 @@
 *** 
 **Furth (2011)**: Handbook of Augmented Reality, New York/Dordrecht/Heidelberg/London: Springer Science+Business Media 
 *** 
+**Jöst, Matthias Dr. (2013)**: Indoor Navigation – Wenn die GPS Signale ausbleiben, Heidelberg  mobil International GmbH, 2013
+***
+**Julian, Mennenöh, et. al. (2010)**: Customer Touchpoints im stationären Einzelhandel – Potenzial von Pervasive Computing, Marketing Review St. Gallen, 2010 
+***
 **Seitz (2011)**: Augmented Reality im Marketing, Theoretische Fundierung und empirischer Vergleich zu anderen Marketinginstrumenten, o.O.: GRIN Verlag   
+***
+**S.L. Ting, et. al. (2011)** : The Study on Using Passive RFID Tags for Indoor Positioning, Hongkong, 2011 
 ***
 **Tönnis (2010)**: Augmented Reality, Einblick in die erweiterte Realität, Berlin/Heidelberg: Springer Verlag 
 *** 
-**S.L. Ting, et. al. (2011)** : The Study on Using Passive RFID Tags for Indoor Positioning, Hongkong, 2011 
-***
 **Xiong, Zhoubing, et. al. (2013)**: Hybrid WSN and RFID indoor positioning and tracking system, EUROSIP Journal: Springer Open Journal, 2013
 ***
 **Zeilhofer-Ficker (2015)**: Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH 
