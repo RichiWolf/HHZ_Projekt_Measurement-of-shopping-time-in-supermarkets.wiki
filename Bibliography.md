@@ -59,6 +59,8 @@
 ***
 **Hunter, John Stanley (2018)**: [Eine Veränderung an der Kasse revolutioniert das Einkaufen — etwas Vergleichbares ist seit 40 Jahren nicht passiert]( https://www.businessinsider.de/aldi-lidl-rewe-and-co-eine-veraenderung-revolutioniert-das-einkaufen-2018-); Access-Date: July 20th 2018
 ***
+**IHK Reutlingen (2009)**: [RFID im Handel](https://www.reutlingen.ihk.de/fileadmin/user_upload/www.reutlingen.ihk.de/RFID.pdf), Industrie- und Handelskammer Reutlingen, Access Date: September 09th 2018
+***
 **Jemuel (2017)**: [Everything you need to know about RFID] (https://turbofuture.com/industrial/What-is-RFID-technology-types-of-RFID-tags-RFID-reader-and-components), Turbo Future, Access Date: September 8th 2018
 ***
 **Kistenich, Retscher (2006)**: [Vergleich von Systemen zur Positionsbestimmung und Navigation in Gebäuden](http://geodaesie.info/system/files/privat/zfv_2006_1_Retscher_Kistenich.pdf), n.a.
@@ -83,6 +85,8 @@ Ajay Kumar Garg Engineering College, Ghaziabad, Access-Date: August 31th 2018
 ***
 **Sanam, Srikanth, Sathis (2017)**: [A Study on Li-Fi Technology and Challenges in Connecting Devices](http://www.ijircce.com/upload/2017/march/141_A%20Study.pdf), International Journal of Innovative Research in Computer
 and Communication Engineering, Vol. 5, Issue 3, March 2017, Access-Date: September 4th 2018
+***
+**Schmitt, Klaus (2016)**: [RFID-Transponder](http://blog.pepperl-fuchs.de/_blog/category/rfid/), Pepperl+Fuchs Vertrieb Deutschland GmbH, Access Date: September 9th 2018
 ***
 **Sharma, Raunak, Sanganal (o.J.)**: [Li-Fi Technology Transmission of data through light](http://www.ijcta.com/documents/volumes/vol5issue1/ijcta2014050121.pdf), Int.J.Computer Technology & Applications,Vol 5 (1),150-154; Access-Date: August 31th 2018
 ***
