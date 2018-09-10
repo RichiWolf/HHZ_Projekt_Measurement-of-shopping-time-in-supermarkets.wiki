@@ -59,7 +59,9 @@
 ***
 **Haller (2016)**: [Optische Datenübertragung aus der LED-Leuchte](https://www.elektroniknet.de/elektronik/optoelektronik/optische-datenuebertragung-aus-der-led-leuchte-131070.html), Visible Light Communication (VLC) – brennpunkt: Ausgabe 12.06.2015
 ***
-**Hunter, John Stanley (2018)**: [Eine Veränderung an der Kasse revolutioniert das Einkaufen — etwas Vergleichbares ist seit 40 Jahren nicht passiert]( https://www.businessinsider.de/aldi-lidl-rewe-and-co-eine-veraenderung-revolutioniert-das-einkaufen-2018-); Access-Date: July 20th 2018
+**Hultgren, Papathanopoulos (2014)**: [Evaluating the usage of Bluetooth Low Energy Beacons and Smartphones for Indoor Positioning Systems] (https://gupea.ub.gu.se/bitstream/2077/38854/1/gupea_2077_38854_1.pdf), Access Date: September 10th 2018
+*** 
+**Hunter, John Stanley (2018)**: [Eine Veränderung an der Kasse revolutioniert das Einkaufen — etwas Vergleichbares ist seit 40 Jahren nicht passiert] (https://www.businessinsider.de/aldi-lidl-rewe-and-co-eine-veraenderung-revolutioniert-das-einkaufen-2018-); Access-Date: July 20th 2018
 ***
 **IHK Reutlingen (2009)**: [RFID im Handel](https://www.reutlingen.ihk.de/fileadmin/user_upload/www.reutlingen.ihk.de/RFID.pdf), Industrie- und Handelskammer Reutlingen, Access Date: September 09th 2018
 ***
