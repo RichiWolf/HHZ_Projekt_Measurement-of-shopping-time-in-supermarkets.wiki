@@ -59,6 +59,8 @@
 ***
 **Hunter, John Stanley (2018)**: [Eine Veränderung an der Kasse revolutioniert das Einkaufen — etwas Vergleichbares ist seit 40 Jahren nicht passiert]( https://www.businessinsider.de/aldi-lidl-rewe-and-co-eine-veraenderung-revolutioniert-das-einkaufen-2018-); Access-Date: July 20th 2018
 ***
+**Jemuel (2017)**: [Everything you need to know about RFID] (https://turbofuture.com/industrial/What-is-RFID-technology-types-of-RFID-tags-RFID-reader-and-components), Turbo Future; Access Date: September 8th 2018
+***
 **Kistenich, Retscher (2006)**: [Vergleich von Systemen zur Positionsbestimmung und Navigation in Gebäuden](http://geodaesie.info/system/files/privat/zfv_2006_1_Retscher_Kistenich.pdf), n.a.
 ***
 **Knobloch, Slomczyk (2014)**: [Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED-Beleuchtung](https://opus4.kobv.de/opus4-fhbrb/frontdoor/deliver/index/docId/853/file/140731_ELC_Paper_knobloch.pdf), Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED Beleuchtung. In 4. Elektronik lighting congress 2014 (pp. 1-4).
