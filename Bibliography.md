@@ -33,6 +33,8 @@
 ***
 **Brumitt, Harris, Krumm et al. (2000)**: [Multi-Camera Multi-Person Tracking for EasyLiving](https://www.researchgate.net/profile/Brian_Meyers/publication/3857263_Multi-camera_multi-person_tracking_for_EasyLiving/links/564f483b08aefe619b11ca4d/Multi-camera-multi-person-tracking-for-EasyLiving.pdf), Third IEEE International Workshop on Visual Surveillance, July 1, 2000, Dublin, Ireland 
 ***
+**Danby (o.J.)**: [RFID Solutions](https://www.danbygroup.com/rfidsolutions.php), Danby Group Automatic Identification Solutions, Access Date: August 27th 2018
+***
 **Davis, Ben (2014)**: [Five retailers using NFC and RFID to enhance shopping]( https://econsultancy.com/blog/65307-five-retailers-using-nfc-and-rfid-to-enhance-shopping-but-do-they-work); Access-Date: August 30th 2018
 ***
 **EURO I.D. (o.J.)**: [Wissenswertes zur RFID]( https://www.euroid.com/ueber-euroid/wissenswertes-zur-rfid/wissenswertes-zur-aktiven-rfid-technik/), EURO I.D. Identifikationssysteme GmbH & Co. KG ; Access-Date: August 20th 2018
