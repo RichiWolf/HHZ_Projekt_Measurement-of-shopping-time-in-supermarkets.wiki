@@ -59,7 +59,7 @@
 ***
 **Hunter, John Stanley (2018)**: [Eine Veränderung an der Kasse revolutioniert das Einkaufen — etwas Vergleichbares ist seit 40 Jahren nicht passiert]( https://www.businessinsider.de/aldi-lidl-rewe-and-co-eine-veraenderung-revolutioniert-das-einkaufen-2018-); Access-Date: July 20th 2018
 ***
-**Jemuel (2017)**: [Everything you need to know about RFID] (https://turbofuture.com/industrial/What-is-RFID-technology-types-of-RFID-tags-RFID-reader-and-components), Turbo Future; Access Date: September 8th 2018
+**Jemuel (2017)**: [Everything you need to know about RFID] (https://turbofuture.com/industrial/What-is-RFID-technology-types-of-RFID-tags-RFID-reader-and-components), Turbo Future, Access Date: September 8th 2018
 ***
 **Kistenich, Retscher (2006)**: [Vergleich von Systemen zur Positionsbestimmung und Navigation in Gebäuden](http://geodaesie.info/system/files/privat/zfv_2006_1_Retscher_Kistenich.pdf), n.a.
 ***
@@ -69,7 +69,7 @@
 ***
 **Mietzner, Vandenhouten,Schultz (2014)**: [Neue Ansätze in der Indoor-Navigation – Echter Mehrwert für den stationären Handel?](https://www.researchgate.net/publication/273121255_Neue_Ansatze_in_der_Indoor-Navigation_-_Echter_Mehrwert_fur_den_stationaren_Handel), In Urbanes Leben—Urban Living—Forum GeoBau (Vol. 4, pp. 51-62), Access-Date: June 30th 2018
 ***
-**Neumann, Oliver (2016)**: [Die Zukunft von RFID im Einzelhandel ist schon heute erfahrbar - SML eröffnet RFID Demo Center]( https://www.rfid-im-blick.de/de/201611153566/see-the-future-of-rfid-retail-today.html); Access-Date: August 30th 2018
+**Neumann, Oliver (2016)**: [Die Zukunft von RFID im Einzelhandel ist schon heute erfahrbar - SML eröffnet RFID Demo Center]( https://www.rfid-im-blick.de/de/201611153566/see-the-future-of-rfid-retail-today.html), Access-Date: August 30th 2018
 ***
 **Omanakuttan et al. (2015)**: [Lifi: The Future Technology in Wireless Communication](https://www.ijareeie.com/upload/2015/april/44_8_LiFi.pdf), International Journal of Advanced Research in Electrical,
 Electronics and Instrumentation Engineering, Vol. 4, Issue 4, April 2015; Access-Date: August 31th 2018
@@ -86,15 +86,15 @@ and Communication Engineering, Vol. 5, Issue 3, March 2017, Access-Date: Septemb
 ***
 **Sharma, Raunak, Sanganal (o.J.)**: [Li-Fi Technology Transmission of data through light](http://www.ijcta.com/documents/volumes/vol5issue1/ijcta2014050121.pdf), Int.J.Computer Technology & Applications,Vol 5 (1),150-154; Access-Date: August 31th 2018
 ***
-**Smiley, Suzanne a (2016)**: [Active RFID vs. Passive RFID: What’s the difference](https://blog.atlasrfidstore.com/active-rfid-vs-passive-rfid); Access-Date: August 30th 2018
+**Smiley, Suzanne a (2016)**: [Active RFID vs. Passive RFID: What’s the difference](https://blog.atlasrfidstore.com/active-rfid-vs-passive-rfid), Access-Date: August 30th 2018
 ***
-**Smiley, Suzanne b (2015)**: [4 Companies Using RFID for Supply Chain Management]( https://blog.atlasrfidstore.com/4-companies-using-rfid-for-supply-chain-management); Access-Date: August 30th 2018
+**Smiley, Suzanne b (2015)**: [4 Companies Using RFID for Supply Chain Management]( https://blog.atlasrfidstore.com/4-companies-using-rfid-for-supply-chain-management), Access-Date: August 30th 2018
 ***
 **Süßel (2014)**: [Beacon Kompendium – Am Anfang steht die Technik] 
 (https://www.mobile-zeitgeist.com/beacon-kompendium-am-anfang-steht-die-technik/?cookie-state-change=1535738089303), Access-Date: September 9th 2018
 ***
-**Swedberg, Claire (2015)**: [RFID Delivers Location-Based Data at Helsinki Mall]( http://www.rfidjournal.com/articles/view?12922); Access-Date: August 30th 2018
+**Swedberg, Claire (2015)**: [RFID Delivers Location-Based Data at Helsinki Mall]( http://www.rfidjournal.com/articles/view?12922), Access-Date: August 30th 2018
 ***
-**Tiemann, Claus-Peter (2007)**: [RFID im Supermarkt: Die Antenne von Kasse 4]( https://www.stern.de/digital/technik/rfid-im-supermarkt-die-antenne-von-kasse-4-3364106.html); Access-Date: June 16th 2018
+**Tiemann, Claus-Peter (2007)**: [RFID im Supermarkt: Die Antenne von Kasse 4]( https://www.stern.de/digital/technik/rfid-im-supermarkt-die-antenne-von-kasse-4-3364106.html), Access-Date: June 16th 2018
 ***
 **Zahrani (2018)**: [New Trends in Wireless Communication: A Comparative Analysis and Study on Li-Fi and Wi-Fi Technology (Strength, Security, Privacy and the Future)](http://docsdrive.com/pdfs/knowledgia/ajaps/2018/1-8.pdf), College of Computer Science and Information Technology, King Faisal University, Al-Ahsa, Asian J. Applied Sci., 11 (1): 1-8, 2018, Access-Date: September 4th 2018
