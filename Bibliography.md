@@ -73,6 +73,7 @@
 ***
 **Langer,  Vučić, Walewski (2011)**: [Zusatzfunktionen und Mehrwertdienste mit LED-Beleuchtung: Visible-Light Communications ](https://www.researchgate.net/publication/280733402_Zusatzfunktionen_und_Mehrwertdienste_mit_LED-Beleuchtung_Visible-Light_Communications), Conference: Conference: VDI BERICHTE, Volume: 2127, München
 ***
+**Leopold, Reuter (2017)**:(https://dl.gi.de/handle/20.500.12116/3293), Access Date: September 10th 2018
 **Metro Group (2017)**: [Aufteilung der METRO GROUP](https://archiv.metrogroup.de/), Access Date: September 5th 2018
 ***
 **Mietzner, Vandenhouten,Schultz (2014)**: [Neue Ansätze in der Indoor-Navigation – Echter Mehrwert für den stationären Handel?](https://www.researchgate.net/publication/273121255_Neue_Ansatze_in_der_Indoor-Navigation_-_Echter_Mehrwert_fur_den_stationaren_Handel), In Urbanes Leben—Urban Living—Forum GeoBau (Vol. 4, pp. 51-62), Access-Date: June 30th 2018
