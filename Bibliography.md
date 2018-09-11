@@ -5,6 +5,8 @@
 ***
 **Arnon (2015)**: Visible Light Communication: Cambridge University Press
 ***
+**Bai, Yuntian Brian, et. al. (o.J.)**: [Overview of RFID-Based Indoor Positioning Technology](https://pdfs.semanticscholar.org/bc61/b9527b2901dcfa4683483373c24ee5a2a642.pdf), RMIT University, Australia, Access Date: September 9th 2018
+***
 **Barolli / Enokido (2018)**: Innovative Mobile and Internet Services in Ubiquitous Computing, Proceedings of the 11th International Conference on Innovative Mobile and Internet Services (IMIS – 2017), Tokyo: Springer International Publishing AG 
 *** 
 **Furth (2011)**: Handbook of Augmented Reality, New York/Dordrecht/Heidelberg/London: Springer Science+Business Media 
