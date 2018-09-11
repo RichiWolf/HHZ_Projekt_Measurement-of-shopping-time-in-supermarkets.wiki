@@ -72,6 +72,8 @@
 ***
 **IHK Reutlingen (2009)**: [RFID im Handel](https://www.reutlingen.ihk.de/fileadmin/user_upload/www.reutlingen.ihk.de/RFID.pdf), Industrie- und Handelskammer Reutlingen, Access Date: September 09th 2018
 ***
+**infsoft (o.J.)**: [Indoor Positionsbestimmung mit RFID] (https://www.indoornavigation.de/wiki/indoor-positionsbestimmung-mit-rfid-radio-frequency-identification, infsoft GmbH– smart connected locations, Access Date: August 27th September
+***
 **Jemuel (2017)**: [Everything you need to know about RFID] (https://turbofuture.com/industrial/What-is-RFID-technology-types-of-RFID-tags-RFID-reader-and-components), Turbo Future, Access Date: September 8th 2018
 ***
 **Kistenich, Retscher (2006)**: [Vergleich von Systemen zur Positionsbestimmung und Navigation in Gebäuden](http://geodaesie.info/system/files/privat/zfv_2006_1_Retscher_Kistenich.pdf), n.a.
