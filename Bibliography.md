@@ -130,4 +130,10 @@ and Communication Engineering, Vol. 5, Issue 3, March 2017, Access-Date: Septemb
 ***
 **Tiemann, Claus-Peter (2007)**: [RFID im Supermarkt: Die Antenne von Kasse 4]( https://www.stern.de/digital/technik/rfid-im-supermarkt-die-antenne-von-kasse-4-3364106.html), Access-Date: June 16th 2018
 ***
+**XTremeGN UG e (o.J.)**: [RFID Energieübertragung](https://www.rfid-grundlagen.de/energieversorgung.html), das RFID Informationsportal, Access Date: August 20th 2018
+***
+**XTremeGN UG f (o.J.)**: [RFID Frequenzen](https://www.rfid-grundlagen.de/frequenzen.html), das RFID Informationsportal, Access Date: August 20th 2018
+***
+**XTremeGN UG r (o.J.)**: [RFID Reichweite](https://www.rfid-grundlagen.de/reichweite.html), das RFID Informationsportal, Access Date: August 20th 2018
+***
 **Zahrani (2018)**: [New Trends in Wireless Communication: A Comparative Analysis and Study on Li-Fi and Wi-Fi Technology (Strength, Security, Privacy and the Future)](http://docsdrive.com/pdfs/knowledgia/ajaps/2018/1-8.pdf), College of Computer Science and Information Technology, King Faisal University, Al-Ahsa, Asian J. Applied Sci., 11 (1): 1-8, 2018, Access-Date: September 4th 2018
