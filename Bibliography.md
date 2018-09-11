@@ -15,7 +15,7 @@
 ***
 **Seitz (2011)**: Augmented Reality im Marketing, Theoretische Fundierung und empirischer Vergleich zu anderen Marketinginstrumenten, o.O.: GRIN Verlag   
 ***
-**S.L. Ting, et. al. (2011)** : The Study on Using Passive RFID Tags for Indoor Positioning 
+**Ting, S. L., et. al.(2011)** : The Study on Using Passive RFID Tags for Indoor Positioning 
 ***
 **Tönnis (2010)**: Augmented Reality, Einblick in die erweiterte Realität, Berlin/Heidelberg: Springer Verlag 
 *** 
