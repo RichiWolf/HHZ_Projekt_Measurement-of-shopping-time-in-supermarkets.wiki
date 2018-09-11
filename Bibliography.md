@@ -55,6 +55,8 @@
 ***
 **Fraunhofer-Institut c (2018)**: [Aktuelle Projekte](https://www.hhi.fraunhofer.de/abteilungen/pn/forschungsgruppen/optische-metro-zugangs-und-inhausnetze/projekte.html), Access-Date: June 23th 2018
 ***
+**Gaudlitz, Eva (2016)**: [Tracking mit Beacons oder RFID](https://www.infsoft.de/blog-de/articleid/61/tracking-mit-beacons-oder-rfid), infsoft GmbH, Access Date: September 9th 2018
+***
 **Gu, Lo, Member, et. al. (2009)**: [A Survey of Indoor Positioning Systems for Wireless Personal Networks] (https://www.csd.uoc.gr/~hy439/papers/gu2009pdf.pdf), Access-Date: September 9th 2018
 ***
 **GSMA (2014)**: [A Guide to Bluetooth Beacons]
