@@ -84,7 +84,11 @@
 ***
 **Neumann, Oliver (2016)**: [Die Zukunft von RFID im Einzelhandel ist schon heute erfahrbar - SML eröffnet RFID Demo Center]( https://www.rfid-im-blick.de/de/201611153566/see-the-future-of-rfid-retail-today.html), Access-Date: August 30th 2018
 ***
-**N.U. (2016)**: [Esprit enhances the shopping experience with beacons] (https://www.beaconinside.com/2017/04/10/esprit-beaconinside/), Access-Date: September 11th 2018
+**N.U. (2016)**: [Esprit enhances the shopping experience with beacons] 
+(https://www.beaconinside.com/2017/04/10/esprit-beaconinside/), Access-Date: September 11th 2018
+***
+**N.U. (2015)**: [Apps und Beacons für den Einzelhande]
+(https://www.internetworld.de/e-commerce/beacon/apps-beacons-einzelhandel-1000805.html), Access-Date: September 11th 2018
 ***
 **Omanakuttan et al. (2015)**: [Lifi: The Future Technology in Wireless Communication](https://www.ijareeie.com/upload/2015/april/44_8_LiFi.pdf), International Journal of Advanced Research in Electrical,
 Electronics and Instrumentation Engineering, Vol. 4, Issue 4, April 2015; Access-Date: August 31th 2018
