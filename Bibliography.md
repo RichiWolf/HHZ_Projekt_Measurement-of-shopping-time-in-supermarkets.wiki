@@ -25,6 +25,9 @@
 
 ## Internet
 
+**Adzine (2016)**: [MOBILE - Österreich Ikea wirbt per Beacon-Netzwerk außerhalb der Stores]
+(https://www.adzine.de/2016/12/oesterreich-ikea-wirbt-per-beacon-netzwerk-ausserhalb-der-stores/), Access Date: Semptember 11th 2018
+***
 **Bernau (2016)**: [Funktionsweise, Nutzungsbeispiele und Risiken der Beacon Technologie] (https://www.expertenderit.de/blog/funktionsweise-nutzungsbeispiele-und-risiken-der-beacon-technologie), Access-Date: September 9th 2018
 ***
 **Bhut, Parmar, Mehta (2014)**: [LI-FI Technology – A Visible Light Communication](http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=6255288A5C0AB35BCC7CB2B93EA7B93F?doi=10.1.1.673.5033&rep=rep1&type=pdf), International Journal of Engineering Development and Research, Access-Date: September 2nd 2018
