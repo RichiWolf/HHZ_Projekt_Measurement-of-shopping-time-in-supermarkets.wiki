@@ -128,6 +128,8 @@ and Communication Engineering, Vol. 5, Issue 3, March 2017, Access-Date: Septemb
 ***
 **Swedberg, Claire b(2018)**: [Superdry rolls out RFID across some UK , all US stores](https://www.designretailonline.com/news/industry/superdry-rolls-out-rfid-across-some-u-k-all-u-s-stores/), design:retail, Access Date: September 10th 2018
 ***
+**t3n (2016)**:[Radio Frequency Identification – RFID: „Das Internet der Dinge“](https://t3n.de/magazin/internet-dinge-radio-frequency-identification-rfid-219434/), t3n digital pioneers, yeebase media GmbH, Access Date: August 17th 2018
+***
 **Tiemann, Claus-Peter (2007)**: [RFID im Supermarkt: Die Antenne von Kasse 4]( https://www.stern.de/digital/technik/rfid-im-supermarkt-die-antenne-von-kasse-4-3364106.html), Access-Date: June 16th 2018
 ***
 **XTremeGN UG e (o.J.)**: [RFID Energieübertragung](https://www.rfid-grundlagen.de/energieversorgung.html), das RFID Informationsportal, Access Date: August 20th 2018
