@@ -40,6 +40,8 @@
 ***
 **Brumitt, Harris, Krumm et al. (2000)**: [Multi-Camera Multi-Person Tracking for EasyLiving](https://www.researchgate.net/profile/Brian_Meyers/publication/3857263_Multi-camera_multi-person_tracking_for_EasyLiving/links/564f483b08aefe619b11ca4d/Multi-camera-multi-person-tracking-for-EasyLiving.pdf), Third IEEE International Workshop on Visual Surveillance, July 1, 2000, Dublin, Ireland 
 ***
+**Bundesamt für Sicherheit in der Informationstechnik (2005)**:[Risiken und Chancen des Einsatzes von RFID-Systemen](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/ElekAusweise/RFID/RIKCHA_barrierefrei_pdf.pdf?__blob=publicationFile&v=2), Access Date: August 30th 2018
+***
 **Danby (o.J.)**: [RFID Solutions](https://www.danbygroup.com/rfidsolutions.php), Danby Group Automatic Identification Solutions, Access Date: August 27th 2018
 ***
 **Davis, Ben (2014)**: [Five retailers using NFC and RFID to enhance shopping]( https://econsultancy.com/blog/65307-five-retailers-using-nfc-and-rfid-to-enhance-shopping-but-do-they-work); Access-Date: August 30th 2018
@@ -83,6 +85,8 @@
 **Kistenich, Retscher (2006)**: [Vergleich von Systemen zur Positionsbestimmung und Navigation in Gebäuden](http://geodaesie.info/system/files/privat/zfv_2006_1_Retscher_Kistenich.pdf), n.a.
 ***
 **Knobloch, Slomczyk (2014)**: [Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED-Beleuchtung](https://opus4.kobv.de/opus4-fhbrb/frontdoor/deliver/index/docId/853/file/140731_ELC_Paper_knobloch.pdf), Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED Beleuchtung. In 4. Elektronik lighting congress 2014 (pp. 1-4).
+***
+**Koprek, Matthias (2018)**: [](https://rfid-sicherheit.com/813-rfid-chip-rfid-tag.html), XTremeGN UG, Access Date: August 30th 2018
 ***
 **Langer,  Vučić, Walewski (2011)**: [Zusatzfunktionen und Mehrwertdienste mit LED-Beleuchtung: Visible-Light Communications ](https://www.researchgate.net/publication/280733402_Zusatzfunktionen_und_Mehrwertdienste_mit_LED-Beleuchtung_Visible-Light_Communications), Conference: Conference: VDI BERICHTE, Volume: 2127, München
 ***
