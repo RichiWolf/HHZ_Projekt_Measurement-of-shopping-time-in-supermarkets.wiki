@@ -44,6 +44,8 @@
 ***
 **Davis, Ben (2014)**: [Five retailers using NFC and RFID to enhance shopping]( https://econsultancy.com/blog/65307-five-retailers-using-nfc-and-rfid-to-enhance-shopping-but-do-they-work); Access-Date: August 30th 2018
 ***
+**Donaubauer, Tobias (2017)**: [Indoor Positionsbestimmung: Ortungstechniken im Vergleich](https://www.industry-of-things.de/indoor-positionsbestimmung-ortungstechniken-im-vergleich-a-632311/), infsoft GmbH, Access Date: August 20th 2018
+***
 **EURO I.D. (o.J.)**: [Wissenswertes zur RFID]( https://www.euroid.com/ueber-euroid/wissenswertes-zur-rfid/wissenswertes-zur-aktiven-rfid-technik/), EURO I.D. Identifikationssysteme GmbH & Co. KG ; Access-Date: August 20th 2018
 ***
 **Fan, Li, Luo (2017)**: [Indoor Positioning Systems Based on Visible Light Communication: State of the Art](https://www.researchgate.net/publication/319258577_Indoor_Positioning_Systems_Based_on_Visible_Light_Communication_State_of_the_Art), IEEE Communications Surveys & Tutorials, Access-Date: September 9th 2018
