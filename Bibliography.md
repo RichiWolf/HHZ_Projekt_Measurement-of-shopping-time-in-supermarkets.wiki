@@ -94,6 +94,8 @@
 ***
 **Leopold, Reuter (2017)**:(https://dl.gi.de/handle/20.500.12116/3293), Access Date: September 10th 2018
 ***
+**Location-based Services (O.J.)**: [VISIBLE LIGHT COMMUNICATION (VLC)](https://locationbased-services.de/technologien/vlc/), Access-Date: September 12th 2018
+***
 **Mähnz, Andreas (2007)**: [RFID-Einsatz in metallischer Umgebung](https://www.cismst.org/fileadmin/user_upload/news/Maehnz_RFID-Einsatz_in_metallischer_Umgebung_WS270307.pdf), Fraunhofer Institut, Access Date: August 30th 2018
 ***
 **Metro Group (2017)**: [Aufteilung der METRO GROUP](https://archiv.metrogroup.de/), Access Date: September 5th 2018
