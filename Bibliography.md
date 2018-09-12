@@ -9,6 +9,8 @@
 ***
 **Barolli / Enokido (2018)**: Innovative Mobile and Internet Services in Ubiquitous Computing, Proceedings of the 11th International Conference on Innovative Mobile and Internet Services (IMIS – 2017), Tokyo: Springer International Publishing AG 
 *** 
+**Baulig, Christian (2014)**: [Nutzen und Potentiale von RFID als Nachfolgetechnologie des Barcodes](https://kola.opus.hbz-nrw.de/opus45-kola/frontdoor/deliver/index/docId/886/file/BA_Baulig_Nutzen_und_Potentiale_von_RFID_als_Nachfolgetechnologie_des_Barcodes.pdf), Universität Koblenz, Access Date: August 30th 2018
+***
 **Furth (2011)**: Handbook of Augmented Reality, New York/Dordrecht/Heidelberg/London: Springer Science+Business Media 
 *** 
 **Jöst, Matthias Dr. (2013)**: Indoor Navigation – Wenn die GPS Signale ausbleiben, Heidelberg  mobil International GmbH
@@ -92,11 +94,15 @@
 ***
 **Leopold, Reuter (2017)**:(https://dl.gi.de/handle/20.500.12116/3293), Access Date: September 10th 2018
 ***
+**Mähnz, Andreas (2007)**: [RFID-Einsatz in metallischer Umgebung](https://www.cismst.org/fileadmin/user_upload/news/Maehnz_RFID-Einsatz_in_metallischer_Umgebung_WS270307.pdf), Fraunhofer Institut, Access Date: August 30th 2018
+***
 **Metro Group (2017)**: [Aufteilung der METRO GROUP](https://archiv.metrogroup.de/), Access Date: September 5th 2018
 ***
 **Mietzner, Vandenhouten,Schultz (2014)**: [Neue Ansätze in der Indoor-Navigation – Echter Mehrwert für den stationären Handel?](https://www.researchgate.net/publication/273121255_Neue_Ansatze_in_der_Indoor-Navigation_-_Echter_Mehrwert_fur_den_stationaren_Handel), In Urbanes Leben—Urban Living—Forum GeoBau (Vol. 4, pp. 51-62), Access-Date: June 30th 2018
 ***
 **Neumann, Oliver (2016)**: [Die Zukunft von RFID im Einzelhandel ist schon heute erfahrbar - SML eröffnet RFID Demo Center]( https://www.rfid-im-blick.de/de/201611153566/see-the-future-of-rfid-retail-today.html), Access-Date: August 30th 2018
+***
+**Noll, Josef (o.J.)**: [Components of the RFID System](http://its-wiki.no/images/a/af/Components_of_the_RFID_System.pdf), Access Date: August 31st 2018
 ***
 **N.U. (2016)**: [Esprit enhances the shopping experience with beacons] 
 (https://www.beaconinside.com/2017/04/10/esprit-beaconinside/), Access-Date: September 11th 2018
