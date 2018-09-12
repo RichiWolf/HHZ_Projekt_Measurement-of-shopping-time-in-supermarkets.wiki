@@ -65,10 +65,12 @@
 ***
 **Gaudlitz, Eva (2016)**: [Tracking mit Beacons oder RFID](https://www.infsoft.de/blog-de/articleid/61/tracking-mit-beacons-oder-rfid), infsoft GmbH, Access Date: September 9th 2018
 ***
-**Gu, Lo, Member, et. al. (2009)**: [A Survey of Indoor Positioning Systems for Wireless Personal Networks] (https://www.csd.uoc.gr/~hy439/papers/gu2009pdf.pdf), Access-Date: September 9th 2018
-***
 **GSMA (2014)**: [A Guide to Bluetooth Beacons]
 (https://www.gsma.com/digitalcommerce/wp-content/uploads/2013/10/A-guide-to-BLE-beacons-FINAL-18-Sept-14.pdf), Access-Date: September 9th 2018
+***
+**Gu, Lo, Member, et. al. (2009)**: [A Survey of Indoor Positioning Systems for Wireless Personal Networks] (https://www.csd.uoc.gr/~hy439/papers/gu2009pdf.pdf), Access-Date: September 9th 2018
+***
+**Günther (2017)**: [Beleuchtungssysteme zur Indoor-Lokalisierung nutzen - Von Beacons und Visual Light Communication](https://ixtenso.com/de/story/32279-beleuchtungssysteme-zur-indoor-lokalisierung-nutzen.html), iXtenso, Access-Date: September 12th 2018
 ***
 **Haas (2013)**: [High-speed wireless networking using visible light](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.570.9789&rep=rep1&type=pdf), The University of Edinburgh, United Kingdom, Access-Date: September 2nd 2018
 ***
