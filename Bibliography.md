@@ -129,6 +129,8 @@ and Communication Engineering, Vol. 5, Issue 3, March 2017, Access-Date: Septemb
 ***
 **Sharma, Raunak, Sanganal (o.J.)**: [Li-Fi Technology Transmission of data through light](http://www.ijcta.com/documents/volumes/vol5issue1/ijcta2014050121.pdf), Int.J.Computer Technology & Applications,Vol 5 (1),150-154; Access-Date: August 31th 2018
 ***
+**Signify (2017)** : [Neues, kundenfreundliches Einkaufserlebnis bei Edeka Paschmann durch Philips LED-Beleuchtung kombiniert mit Indoor-Positionierungstechnologie](https://www.signify.com/de-de/about/news/press-release-archive/2017/20170305-philips-led-beleuchtung-bei-edeka-paschmann)https://www.signify.com/de-de/about/news/press-release-archive/2017/20170305-philips-led-beleuchtung-bei-edeka-paschmann, Access-Date: September 7th 2018
+***
 **Smiley, Suzanne a (2016)**: [Active RFID vs. Passive RFID: What’s the difference](https://blog.atlasrfidstore.com/active-rfid-vs-passive-rfid), Access-Date: August 30th 2018
 ***
 **Smiley, Suzanne b (2015)**: [4 Companies Using RFID for Supply Chain Management]( https://blog.atlasrfidstore.com/4-companies-using-rfid-for-supply-chain-management), Access-Date: August 30th 2018
