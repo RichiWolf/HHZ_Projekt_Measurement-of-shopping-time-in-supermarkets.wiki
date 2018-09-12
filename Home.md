@@ -27,7 +27,7 @@ The methods will be as follows:
 The results are creating a knowledge base for technologies and applications of purchasing time measurement as well as a documentation and possible prototype development as to how the purchase time measurement could be carried out in a retailer store. Additionally there is a pronunciation of an instruction/recommendation.
 
 ## Transfer
-Preparation of a scientific paper documenting the results of the project. Additional presentation of the project results at the HHZ project presentations and, if necessary, at a conference.
+Preparation of a scientific paper documenting the results of the project. Additional there will be a presentation of the project results at the HHZ project presentation day in October 2018.
 
 ## Project members
 
