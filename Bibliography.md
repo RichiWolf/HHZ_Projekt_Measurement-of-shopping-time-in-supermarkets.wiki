@@ -48,6 +48,8 @@
 ***
 **Davis, Ben (2014)**: [Five retailers using NFC and RFID to enhance shopping]( https://econsultancy.com/blog/65307-five-retailers-using-nfc-and-rfid-to-enhance-shopping-but-do-they-work); Access-Date: August 30th 2018
 ***
+**Donaldson, Tara (2014)**: [Everything you need to know about RFID and your business: From implementation, to costs, to omnichannel and the future of RFID in retail.](https://sourcingjournal.com/wp-content/uploads/2014/05/RFID-report.pdf), Sourcing Journal, Access Date: September 12th 2018
+***
 **Donaubauer, Tobias (2017)**: [Indoor Positionsbestimmung: Ortungstechniken im Vergleich](https://www.industry-of-things.de/indoor-positionsbestimmung-ortungstechniken-im-vergleich-a-632311/), infsoft GmbH, Access Date: August 20th 2018
 ***
 **EURO I.D. (o.J.)**: [Wissenswertes zur RFID]( https://www.euroid.com/ueber-euroid/wissenswertes-zur-rfid/wissenswertes-zur-aktiven-rfid-technik/), EURO I.D. Identifikationssysteme GmbH & Co. KG ; Access-Date: August 20th 2018
@@ -95,6 +97,8 @@
 **Langer,  Vučić, Walewski (2011)**: [Zusatzfunktionen und Mehrwertdienste mit LED-Beleuchtung: Visible-Light Communications ](https://www.researchgate.net/publication/280733402_Zusatzfunktionen_und_Mehrwertdienste_mit_LED-Beleuchtung_Visible-Light_Communications), Conference: Conference: VDI BERICHTE, Volume: 2127, München
 ***
 **Leopold, Reuter (2017)**:(https://dl.gi.de/handle/20.500.12116/3293), Access Date: September 10th 2018
+***
+**Lipps, Jakob (2016)**:[Radio Frequency Identification – RFID: „Das Internet der Dinge“](https://t3n.de/magazin/internet-dinge-radio-frequency-identification-rfid-219434/), t3n digital pioneers, yeebase media GmbH, Access Date: August 17th 2018
 ***
 **Location-based Services (O.J.)**: [VISIBLE LIGHT COMMUNICATION (VLC)](https://locationbased-services.de/technologien/vlc/), Access-Date: September 12th 2018
 ***
@@ -151,8 +155,6 @@ and Communication Engineering, Vol. 5, Issue 3, March 2017, Access-Date: Septemb
 **Swedberg, Claire a(2015)**: [RFID Delivers Location-Based Data at Helsinki Mall]( http://www.rfidjournal.com/articles/view?12922), Access-Date: August 30th 2018
 ***
 **Swedberg, Claire b(2018)**: [Superdry rolls out RFID across some UK , all US stores](https://www.designretailonline.com/news/industry/superdry-rolls-out-rfid-across-some-u-k-all-u-s-stores/), design:retail, Access Date: September 10th 2018
-***
-**t3n (2016)**:[Radio Frequency Identification – RFID: „Das Internet der Dinge“](https://t3n.de/magazin/internet-dinge-radio-frequency-identification-rfid-219434/), t3n digital pioneers, yeebase media GmbH, Access Date: August 17th 2018
 ***
 **Tiemann, Claus-Peter (2007)**: [RFID im Supermarkt: Die Antenne von Kasse 4]( https://www.stern.de/digital/technik/rfid-im-supermarkt-die-antenne-von-kasse-4-3364106.html), Access-Date: June 16th 2018
 ***
