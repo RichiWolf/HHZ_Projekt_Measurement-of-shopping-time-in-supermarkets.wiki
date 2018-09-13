@@ -1,6 +1,4 @@
 ## Literature
-**Aguilar-Garcia, A., et al. (2015)**: Enhancing RFID indoor localization with cellular technologies, EUROSIP Journal: Springer Open Journal
-***
 **Altpeter (2017)**: Akzeptanz von Beacons für Location-based Advertising. Eine empirische Analyse aus konsumentenorientierter Sicht, Wiesbaden: Springer Verlag
 ***
 **Arnon (2015)**: Visible Light Communication: Cambridge University Press
@@ -13,18 +11,12 @@
 ***
 **Furth (2011)**: Handbook of Augmented Reality, New York/Dordrecht/Heidelberg/London: Springer Science+Business Media 
 *** 
-**Jöst, Matthias Dr. (2013)**: Indoor Navigation – Wenn die GPS Signale ausbleiben, Heidelberg  mobil International GmbH
-***
-**Julian, Mennenöh, et. al. (2010)**: Customer Touchpoints im stationären Einzelhandel – Potenzial von Pervasive Computing, Marketing Review St. Gallen 
-***
 **Seitz (2011)**: Augmented Reality im Marketing, Theoretische Fundierung und empirischer Vergleich zu anderen Marketinginstrumenten, o.O.: GRIN Verlag   
 ***
 **Ting, S. L., et. al.(2011)** : The Study on Using Passive RFID Tags for Indoor Positioning 
 ***
 **Tönnis (2010)**: Augmented Reality, Einblick in die erweiterte Realität, Berlin/Heidelberg: Springer Verlag 
 *** 
-**Xiong, Zhoubing, et. al. (2013)**: Hybrid WSN and RFID indoor positioning and tracking system, EUROSIP Journal: Springer Open Journal
-***
 **Zeilhofer-Ficker (2015)**: Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH 
 
 ## Internet
@@ -80,8 +72,6 @@
 ***
 **Hultgren, Papathanopoulos (2014)**: [Evaluating the usage of Bluetooth Low Energy Beacons and Smartphones for Indoor Positioning Systems] (https://gupea.ub.gu.se/bitstream/2077/38854/1/gupea_2077_38854_1.pdf), Access Date: September 10th 2018
 *** 
-**Hunter, John Stanley (2018)**: [Eine Veränderung an der Kasse revolutioniert das Einkaufen — etwas Vergleichbares ist seit 40 Jahren nicht passiert] (https://www.businessinsider.de/aldi-lidl-rewe-and-co-eine-veraenderung-revolutioniert-das-einkaufen-2018-); Access-Date: July 20th 2018
-***
 **IHK Reutlingen (2009)**: [RFID im Handel](https://www.reutlingen.ihk.de/fileadmin/user_upload/www.reutlingen.ihk.de/RFID.pdf), Industrie- und Handelskammer Reutlingen, Access Date: September 09th 2018
 ***
 **infsoft (o.J.)**: [Indoor Positionsbestimmung mit RFID] (https://www.indoornavigation.de/wiki/indoor-positionsbestimmung-mit-rfid-radio-frequency-identification, infsoft GmbH– smart connected locations, Access Date: August 27th September
@@ -108,13 +98,9 @@
 ***
 **Mannel, Michael (o.J.)**: [RFID erfolgreich im Unternehmen einführen](https://www.aisci.de/out/whitepaper/pdf/Whitepaper-RFID.pdf), AISCI IDENT GmbH, Access Date: September 12th 2018
 ***
-**Metro Group (2017)**: [Aufteilung der METRO GROUP](https://archiv.metrogroup.de/), Access Date: September 5th 2018
-***
 **Mietzner, Vandenhouten,Schultz (2014)**: [Neue Ansätze in der Indoor-Navigation – Echter Mehrwert für den stationären Handel?](https://www.researchgate.net/publication/273121255_Neue_Ansatze_in_der_Indoor-Navigation_-_Echter_Mehrwert_fur_den_stationaren_Handel), In Urbanes Leben—Urban Living—Forum GeoBau (Vol. 4, pp. 51-62), Access-Date: June 30th 2018
 ***
 **Minter, Steffen (o.J.)**: [Kosten-Nutzen-Analyse](https://wirtschaftslexikon.gabler.de/definition/kosten-nutzen-analyse-40767), Gabler Wirtschaftslexikon, Access Date: September 12th 2018
-***
-**Neumann, Oliver (2016)**: [Die Zukunft von RFID im Einzelhandel ist schon heute erfahrbar - SML eröffnet RFID Demo Center]( https://www.rfid-im-blick.de/de/201611153566/see-the-future-of-rfid-retail-today.html), Access-Date: August 30th 2018
 ***
 **Noll, Josef (o.J.)**: [Components of the RFID System](http://its-wiki.no/images/a/af/Components_of_the_RFID_System.pdf), Access Date: August 31st 2018
 ***
@@ -156,12 +142,6 @@ and Communication Engineering, Vol. 5, Issue 3, March 2017, Access-Date: Septemb
 ***
 **Swedberg, Claire b(2018)**: [Superdry rolls out RFID across some UK , all US stores](https://www.designretailonline.com/news/industry/superdry-rolls-out-rfid-across-some-u-k-all-u-s-stores/), design:retail, Access Date: September 10th 2018
 ***
-**Tiemann, Claus-Peter (2007)**: [RFID im Supermarkt: Die Antenne von Kasse 4]( https://www.stern.de/digital/technik/rfid-im-supermarkt-die-antenne-von-kasse-4-3364106.html), Access-Date: June 16th 2018
-***
-**XTremeGN UG e (o.J.)**: [RFID Energieübertragung](https://www.rfid-grundlagen.de/energieversorgung.html), das RFID Informationsportal, Access Date: August 20th 2018
-***
-**XTremeGN UG f (o.J.)**: [RFID Frequenzen](https://www.rfid-grundlagen.de/frequenzen.html), das RFID Informationsportal, Access Date: August 20th 2018
-***
-**XTremeGN UG r (o.J.)**: [RFID Reichweite](https://www.rfid-grundlagen.de/reichweite.html), das RFID Informationsportal, Access Date: August 20th 2018
+**XTremeGN UG(o.J.)**: [RFID Energieübertragung](https://www.rfid-grundlagen.de/energieversorgung.html), das RFID Informationsportal, Access Date: August 20th 2018
 ***
 **Zahrani (2018)**: [New Trends in Wireless Communication: A Comparative Analysis and Study on Li-Fi and Wi-Fi Technology (Strength, Security, Privacy and the Future)](http://docsdrive.com/pdfs/knowledgia/ajaps/2018/1-8.pdf), College of Computer Science and Information Technology, King Faisal University, Al-Ahsa, Asian J. Applied Sci., 11 (1): 1-8, 2018, Access-Date: September 4th 2018
