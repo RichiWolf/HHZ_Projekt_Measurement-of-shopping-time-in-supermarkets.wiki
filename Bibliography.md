@@ -104,7 +104,7 @@
 ***
 **Mietzner, Vandenhouten,Schultz (2014)**: [Neue Ansätze in der Indoor-Navigation – Echter Mehrwert für den stationären Handel?](https://www.researchgate.net/publication/273121255_Neue_Ansatze_in_der_Indoor-Navigation_-_Echter_Mehrwert_fur_den_stationaren_Handel), In Urbanes Leben—Urban Living—Forum GeoBau (Vol. 4, pp. 51-62), Access-Date: June 30th 2018
 ***
-**Minter, Steffen (o.J.)**: [Kosten-Nutzen-Analyse](https://wirtschaftslexikon.gabler.de/definition/kosten-nutzen-analyse-40767), Access Date: September 12th 2018
+**Minter, Steffen(o.J.)**: [Kosten-Nutzen-Analyse](https://wirtschaftslexikon.gabler.de/definition/kosten-nutzen-analyse-40767), Access Date: September 12th 2018
 ***
 **Neumann, Oliver (2016)**: [Die Zukunft von RFID im Einzelhandel ist schon heute erfahrbar - SML eröffnet RFID Demo Center]( https://www.rfid-im-blick.de/de/201611153566/see-the-future-of-rfid-retail-today.html), Access-Date: August 30th 2018
 ***
