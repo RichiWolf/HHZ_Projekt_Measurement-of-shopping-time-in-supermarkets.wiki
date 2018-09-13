@@ -98,6 +98,8 @@
 ***
 **Location-based Services (O.J.)**: [VISIBLE LIGHT COMMUNICATION (VLC)](https://locationbased-services.de/technologien/vlc/), Access-Date: September 12th 2018
 ***
+**Lowry (2015)**: [RFID Tag Selection: 5 Considerations for a Successful System Implementation](https://2k7p22nx6oe213gsh48gkhoz-wpengine.netdna-ssl.com/wp-content/uploads/2015/08/Lowry_RFID_Tag_Selection_5_Considerations_WP.pdf), Lowry Solutions, Inc., Access Date: September 12th 2018
+***
 **Mähnz, Andreas (2007)**: [RFID-Einsatz in metallischer Umgebung](https://www.cismst.org/fileadmin/user_upload/news/Maehnz_RFID-Einsatz_in_metallischer_Umgebung_WS270307.pdf), Fraunhofer Institut, Access Date: August 30th 2018
 ***
 **Metro Group (2017)**: [Aufteilung der METRO GROUP](https://archiv.metrogroup.de/), Access Date: September 5th 2018
