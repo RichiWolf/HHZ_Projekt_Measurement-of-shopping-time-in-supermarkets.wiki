@@ -17,7 +17,7 @@
 ***
 **Tönnis (2010)**: Augmented Reality, Einblick in die erweiterte Realität, Berlin/Heidelberg: Springer Verlag 
 *** 
-##### Zeilhofer-Ficker (2015): <p>Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH 
+##### Zeilhofer-Ficker (2015): Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH 
 
 ## Internet
 
