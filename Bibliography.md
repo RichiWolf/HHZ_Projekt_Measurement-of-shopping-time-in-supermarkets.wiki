@@ -5,7 +5,7 @@ Akzeptanz von Beacons für Location-based Advertising. Eine empirische Analyse a
 #### Arnon (2015): 
 Visible Light Communication: Cambridge University Press
 ***
-### Bai, Yuntian Brian, et. al. (o.J.): 
+#### Bai, Yuntian Brian, et. al. (o.J.): 
 [Overview of RFID-Based Indoor Positioning Technology](https://pdfs.semanticscholar.org/bc61/b9527b2901dcfa4683483373c24ee5a2a642.pdf), RMIT University, Australia, Access Date: September 9th 2018
 ***
 #### Barolli / Enokido (2018):
