@@ -145,7 +145,7 @@ Wissenswertes zur RFID]( https://www.euroid.com/ueber-euroid/wissenswertes-zur-r
 #### Mannel, Michael (o.J.): 
 [RFID erfolgreich im Unternehmen einführen](https://www.aisci.de/out/whitepaper/pdf/Whitepaper-RFID.pdf), AISCI IDENT GmbH, Access Date: September 12th 2018
 ***
-#### Mietzner, Vandenhouten,Schultz (2014): 
+#### Mietzner, Vandenhouten, Schultz (2014): 
 [Neue Ansätze in der Indoor-Navigation – Echter Mehrwert für den stationären Handel?](https://www.researchgate.net/publication/273121255_Neue_Ansatze_in_der_Indoor-Navigation_-_Echter_Mehrwert_fur_den_stationaren_Handel), In Urbanes Leben—Urban Living—Forum GeoBau (Vol. 4, pp. 51-62), Access-Date: June 30th 2018
 ***
 #### Minter, Steffen (o.J.): 
