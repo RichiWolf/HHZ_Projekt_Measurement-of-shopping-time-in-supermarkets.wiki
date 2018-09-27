@@ -58,7 +58,7 @@ Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH
 #### Boring, Sebastian (2015): 
 [Augmented and Virtual Reality for Mobile Devices](http://www.mmi.ifi.lmu.de/fileadmin/mimuc/hs_2005/12_AugmentedAndVirtualReality_SebastianBoring.pdf), Access-Date: August 30th 2018
 ***
-#### Brumitt, Meyers, Krumm et al. (o. J.): 
+#### Brumitt, Meyers, Krumm et al. (n.d.): 
 [EasyLiving: Technologies for Intelligent Environments ](https://courses.cs.washington.edu/courses/cse590es/00au/papers/brumitt2.pdf)
 ***
 #### Brumitt, Harris, Krumm et al. (2000): 
@@ -154,7 +154,7 @@ Wissenswertes zur RFID]( https://www.euroid.com/ueber-euroid/wissenswertes-zur-r
 #### Lipps, Jakob (2016):
 [Radio Frequency Identification – RFID: „Das Internet der Dinge“](https://t3n.de/magazin/internet-dinge-radio-frequency-identification-rfid-219434/), t3n digital pioneers, yeebase media GmbH, Access Date: August 17th 2018
 ***
-#### Location-based Services (O.J.): 
+#### Location-based Services (n.d.): 
 [VISIBLE LIGHT COMMUNICATION (VLC)](https://locationbased-services.de/technologien/vlc/), Access-Date: September 12th 2018
 ***
 #### Lowry (2015): 
@@ -169,16 +169,16 @@ Wissenswertes zur RFID]( https://www.euroid.com/ueber-euroid/wissenswertes-zur-r
 #### Mietzner, Vandenhouten, Schultz (2014): 
 [Neue Ansätze in der Indoor-Navigation – Echter Mehrwert für den stationären Handel?](https://www.researchgate.net/publication/273121255_Neue_Ansatze_in_der_Indoor-Navigation_-_Echter_Mehrwert_fur_den_stationaren_Handel), In Urbanes Leben—Urban Living—Forum GeoBau (Vol. 4, pp. 51-62), Access-Date: June 30th 2018
 ***
-#### Minter, Steffen (o.J.): 
+#### Minter, Steffen (n.d.): 
 [Kosten-Nutzen-Analyse](https://wirtschaftslexikon.gabler.de/definition/kosten-nutzen-analyse-40767), Gabler Wirtschaftslexikon, Access Date: September 12th 2018
 ***
-#### Minter, Steffen (o.J.): 
+#### Minter, Steffen (n.d.): 
 [Kosten-Nutzen-Analyse](https://wirtschaftslexikon.gabler.de/definition/kosten-nutzen-analyse-40767), Gabler Wirtschaftslexikon, Access Date: September 12th 2018
 ***
 #### Neges, Herms-Matthias (2015): 
 [Smart Augmented Reality Lösung für die Indoor-Navigation und Instandhaltung](https://www.researchgate.net/publication/314964879_Smart_Augmented_Reality_Losung_fur_die_Indoor-Navigation_und_Instandhaltung), Access-Date: July 6th 2018
 ***
-#### Noll, Josef (o.J.): 
+#### Noll, Josef (n.d.): 
 [Components of the RFID System](http://its-wiki.no/images/a/af/Components_of_the_RFID_System.pdf), Access Date: August 31st 2018
 ***
 #### Nubert Electronic GmbH (n.d.): 
@@ -198,7 +198,7 @@ Electronics and Instrumentation Engineering, Vol. 4, Issue 4, April 2015; Access
 #### Philips b (2017): 
 [Geführt durch Licht von Philips Lighting zur Innenraum-Navigation Media Markt Kunden in den Niederlanden finden die Produkte schneller](https://www.signify.com/de-de/about/news/press-release-archive/2017/20170426-philips-lighting-store-guide-app-mediamarkt#), Access-Date: July 14th 2018
 ***
-#### Poole, Ian (o.J.): 
+#### Poole, Ian (n.d.): 
 [RFID Tags, Tagging & Smart Labels](https://www.radio-electronics.com/info/wireless/radio-frequency-identification-rfid/tags-tagging-transponders-smart-labels.php), Radio Electronics - Resources and analysis for electronics engineers, Access Date: August 27th 2018
 ***
 #### Saini (2016):
@@ -209,7 +209,7 @@ Ajay Kumar Garg Engineering College, Ghaziabad, Access-Date: August 31th 2018
 [A Study on Li-Fi Technology and Challenges in Connecting Devices](http://www.ijircce.com/upload/2017/march/141_A%20Study.pdf), International Journal of Innovative Research in Computer
 and Communication Engineering, Vol. 5, Issue 3, March 2017, Access-Date: September 4th 2018
 ***
-#### Sharma, Raunak, Sanganal (o.J.): 
+#### Sharma, Raunak, Sanganal (n.d.): 
 [Li-Fi Technology Transmission of data through light](http://www.ijcta.com/documents/volumes/vol5issue1/ijcta2014050121.pdf), Int.J.Computer Technology & Applications,Vol 5 (1),150-154; Access-Date: August 31th 2018
 ***
 #### Signify (2017): 
