@@ -167,6 +167,9 @@ Wissenswertes zur RFID]( https://www.euroid.com/ueber-euroid/wissenswertes-zur-r
 #### Noll, Josef (o.J.): 
 [Components of the RFID System](http://its-wiki.no/images/a/af/Components_of_the_RFID_System.pdf), Access Date: August 31st 2018
 ***
+#### Nubert Electronic GmbH (n.d.): 
+[nuReality](https://www.nubert.de/nureality-apps/441/), Access Date: August 31st 2018
+***
 #### N.U. (2015): 
 [Apps und Beacons für den Einzelhande]
 (https://www.internetworld.de/e-commerce/beacon/apps-beacons-einzelhandel-1000805.html), Access-Date: September 11th 2018
