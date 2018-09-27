@@ -79,6 +79,9 @@ Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH
 #### Donaubauer, Tobias (2017): 
 Indoor Positionsbestimmung: Ortungstechniken im Vergleich](https://www.industry-of-things.de/indoor-positionsbestimmung-ortungstechniken-im-vergleich-a-632311/), infsoft GmbH, Access Date: August 20th 2018
 ***
+#### Einspieler, Marko (2012): 
+[Augmented Reality (AR) – Der Einfluss von AR auf die Geokommunikation](http://othes.univie.ac.at/23923/1/2012-10-05_0500203.pdf), Access-Date: August 30th 2018
+***
 #### EURO I.D. (o.J.): 
 Wissenswertes zur RFID]( https://www.euroid.com/ueber-euroid/wissenswertes-zur-rfid/wissenswertes-zur-aktiven-rfid-technik/), EURO I.D. Identifikationssysteme GmbH & Co. KG ; Access-Date: August 20th 2018
 ***
