@@ -40,6 +40,9 @@ Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH
 [MOBILE - Österreich Ikea wirbt per Beacon-Netzwerk außerhalb der Stores]
 (https://www.adzine.de/2016/12/oesterreich-ikea-wirbt-per-beacon-netzwerk-ausserhalb-der-stores/), Access Date: Semptember 11th 2018
 ***
+#### Bade, Christian (2012): 
+[Untersuchungen zum Einsatz der Augmented Reality Technologie für Soll/Ist-Vergleiche von Betriebsmitteln in der Fertigungsplanung](https://d-nb.info/1053914377/34), Access Date: August 30th 2018
+***
 #### Baldwin, Caroline (2018): 
 [Superdry to roll out RFID] (https://www.essentialretail.com/news/superdry-rfid/), Essential Retail, Access Date: September 9th 2018
 ***
