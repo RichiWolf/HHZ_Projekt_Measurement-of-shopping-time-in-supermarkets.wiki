@@ -14,6 +14,9 @@ Innovative Mobile and Internet Services in Ubiquitous Computing, Proceedings of 
 #### Baulig, Christian (2014):
 [Nutzen und Potentiale von RFID als Nachfolgetechnologie des Barcodes](https://kola.opus.hbz-nrw.de/opus45-kola/frontdoor/deliver/index/docId/886/file/BA_Baulig_Nutzen_und_Potentiale_von_RFID_als_Nachfolgetechnologie_des_Barcodes.pdf), Universität Koblenz, Access Date: August 30th 2018
 ***
+#### Bruhn (20017):
+Dienstleistungen 4.0 - Konzepte - Methoden - Instrumente, Wiesbaden: Springer Verlag
+***
 #### Furth (2011): 
 Handbook of Augmented Reality, New York/Dordrecht/Heidelberg/London: Springer Science+Business Media 
 *** 
