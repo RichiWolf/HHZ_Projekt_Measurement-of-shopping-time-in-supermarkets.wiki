@@ -118,6 +118,9 @@ Wissenswertes zur RFID]( https://www.euroid.com/ueber-euroid/wissenswertes-zur-r
 #### Kistenich, Retscher (2006): 
 [Vergleich von Systemen zur Positionsbestimmung und Navigation in Gebäuden](http://geodaesie.info/system/files/privat/zfv_2006_1_Retscher_Kistenich.pdf), n.a.
 ***
+
+#### Klose u.a. (2017): 
+[Augmented-Reality-Indoornavigation mit Datenbrillen](https://dl.gi.de/bitstream/handle/20.500.12116/3270/2017_MCI_355.pdf?sequence=1&isAllowed=y), Access Date: July 6th 2018
 #### Knobloch, Slomczyk (2014): 
 [Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED-Beleuchtung](https://opus4.kobv.de/opus4-fhbrb/frontdoor/deliver/index/docId/853/file/140731_ELC_Paper_knobloch.pdf), Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED Beleuchtung. In 4. Elektronik lighting congress 2014 (pp. 1-4).
 ***
