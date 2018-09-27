@@ -109,7 +109,7 @@ Wissenswertes zur RFID]( https://www.euroid.com/ueber-euroid/wissenswertes-zur-r
 [A Guide to Bluetooth Beacons](https://www.gsma.com/digitalcommerce/wp-content/uploads/2013/10/A-guide-to-BLE-beacons-FINAL-18-Sept-14.pdf), Access-Date: September 9th 2018
 ***
 #### Gu, Lo, Member, et. al. (2009): 
-[A Survey of Indoor Positioning Systems for Wireless Personal Networks] (https://www.csd.uoc.gr/~hy439/papers/gu2009pdf.pdf), Access-Date: September 9th 2018
+[A Survey of Indoor Positioning Systems for Wireless Personal Networks](https://www.csd.uoc.gr/~hy439/papers/gu2009pdf.pdf), Access-Date: September 9th 2018
 ***
 #### Günther (2017): 
 [Beleuchtungssysteme zur Indoor-Lokalisierung nutzen - Von Beacons und Visual Light Communication](https://ixtenso.com/de/story/32279-beleuchtungssysteme-zur-indoor-lokalisierung-nutzen.html), iXtenso, Access-Date: September 12th 2018
@@ -121,7 +121,7 @@ Wissenswertes zur RFID]( https://www.euroid.com/ueber-euroid/wissenswertes-zur-r
 [Optische Datenübertragung aus der LED-Leuchte](https://www.elektroniknet.de/elektronik/optoelektronik/optische-datenuebertragung-aus-der-led-leuchte-131070.html), Visible Light Communication (VLC) – brennpunkt: Ausgabe 12.06.2015
 ***
 #### Hultgren, Papathanopoulos (2014): 
-[Evaluating the usage of Bluetooth Low Energy Beacons and Smartphones for Indoor Positioning Systems] (https://gupea.ub.gu.se/bitstream/2077/38854/1/gupea_2077_38854_1.pdf), Access Date: September 10th 2018
+[Evaluating the usage of Bluetooth Low Energy Beacons and Smartphones for Indoor Positioning Systems](https://gupea.ub.gu.se/bitstream/2077/38854/1/gupea_2077_38854_1.pdf), Access Date: September 10th 2018
 *** 
 #### IHK Reutlingen (2009): 
 [RFID im Handel](https://www.reutlingen.ihk.de/fileadmin/user_upload/www.reutlingen.ihk.de/RFID.pdf), Industrie- und Handelskammer Reutlingen, Access Date: September 09th 2018
