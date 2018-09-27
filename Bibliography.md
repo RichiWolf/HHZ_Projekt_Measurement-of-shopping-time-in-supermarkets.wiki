@@ -214,6 +214,9 @@ and Communication Engineering, Vol. 5, Issue 3, March 2017, Access-Date: Septemb
 #### Swedberg, Claire b(2018): 
 [Superdry rolls out RFID across some UK , all US stores](https://www.designretailonline.com/news/industry/superdry-rolls-out-rfid-across-some-u-k-all-u-s-stores/), design:retail, Access Date: September 10th 2018
 ***
+#### Tümler, Johannes (2009): 
+[Untersuchungen zu nutzerbezogenen und technischen Aspekten beim Einsatz mobiler Augmented Reality Systeme in industriellen Anwendungen](https://d-nb.info/999704648/34), Access Date: August 30th 2018
+***
 #### XTremeGN UG(o.J.): 
 [RFID Energieübertragung](https://www.rfid-grundlagen.de/energieversorgung.html), das RFID Informationsportal, Access Date: August 20th 2018
 ***
