@@ -33,7 +33,9 @@ Augmented Reality, Einblick in die erweiterte Realität, Berlin/Heidelberg: Spri
 Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH 
 
 ## Internet
-
+#### ABI Research (2017):
+[Augmented and Virtual Reality: the First Wave of 5G Killer Apps](https://www.qualcomm.com/media/documents/files/augmented-and-virtual-reality-the-first-wave-of-5g-killer-apps.pdf), Access Date: August 30th 2018
+***
 #### Adzine (2016):
 [MOBILE - Österreich Ikea wirbt per Beacon-Netzwerk außerhalb der Stores]
 (https://www.adzine.de/2016/12/oesterreich-ikea-wirbt-per-beacon-netzwerk-ausserhalb-der-stores/), Access Date: Semptember 11th 2018
