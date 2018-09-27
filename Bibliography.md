@@ -145,8 +145,8 @@ Wissenswertes zur RFID]( https://www.euroid.com/ueber-euroid/wissenswertes-zur-r
 #### Langer,  Vučić, Walewski (2011): 
 [Zusatzfunktionen und Mehrwertdienste mit LED-Beleuchtung: Visible-Light Communications ](https://www.researchgate.net/publication/280733402_Zusatzfunktionen_und_Mehrwertdienste_mit_LED-Beleuchtung_Visible-Light_Communications), Conference: Conference: VDI BERICHTE, Volume: 2127, München
 ***
-#### Leopold, Reuter (2017):
-(https://dl.gi.de/handle/20.500.12116/3293), Access Date: September 10th 2018
+#### Leopold, Reuter (2017): 
+[Kundenakzeptanz von Bluetooth-Beacons im Lebensmittelhandel ](https://dl.gi.de/handle/20.500.12116/3293), Access Date: September 10th 2018
 ***
 #### Lipps, Jakob (2016):
 [Radio Frequency Identification – RFID: „Das Internet der Dinge“](https://t3n.de/magazin/internet-dinge-radio-frequency-identification-rfid-219434/), t3n digital pioneers, yeebase media GmbH, Access Date: August 17th 2018
