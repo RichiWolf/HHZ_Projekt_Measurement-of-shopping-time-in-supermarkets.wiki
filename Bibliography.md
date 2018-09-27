@@ -103,7 +103,7 @@ Wissenswertes zur RFID]( https://www.euroid.com/ueber-euroid/wissenswertes-zur-r
 [Tracking mit Beacons oder RFID](https://www.infsoft.de/blog-de/articleid/61/tracking-mit-beacons-oder-rfid), infsoft GmbH, Access Date: September 9th 2018
 ***
 #### GSMA (2014): 
-[A Guide to Bluetooth Beacons]((https://www.gsma.com/digitalcommerce/wp-content/uploads/2013/10/A-guide-to-BLE-beacons-FINAL-18-Sept-14.pdf), Access-Date: September 9th 2018
+[A Guide to Bluetooth Beacons](https://www.gsma.com/digitalcommerce/wp-content/uploads/2013/10/A-guide-to-BLE-beacons-FINAL-18-Sept-14.pdf), Access-Date: September 9th 2018
 ***
 #### Gu, Lo, Member, et. al. (2009): 
 [A Survey of Indoor Positioning Systems for Wireless Personal Networks] (https://www.csd.uoc.gr/~hy439/papers/gu2009pdf.pdf), Access-Date: September 9th 2018
@@ -221,6 +221,7 @@ and Communication Engineering, Vol. 5, Issue 3, March 2017, Access-Date: Septemb
 [Active RFID vs. Passive RFID: What’s the difference](https://blog.atlasrfidstore.com/active-rfid-vs-passive-rfid), Access-Date: August 30th 2018
 ***
 #### Süßel (2014): 
+[Beacon Kompendium – Am Anfang steht die Technik](https://www.mobile-zeitgeist.com/beacon-kompendium-am-anfang-steht-die-technik/?cookie-state-change=1535738089303)
 [Beacon Kompendium – Am Anfang steht die Technik] 
 (https://www.mobile-zeitgeist.com/beacon-kompendium-am-anfang-steht-die-technik/?cookie-state-change=1535738089303), Access-Date: September 9th 2018
 ***
