@@ -17,6 +17,9 @@ Innovative Mobile and Internet Services in Ubiquitous Computing, Proceedings of 
 #### Furth (2011): 
 Handbook of Augmented Reality, New York/Dordrecht/Heidelberg/London: Springer Science+Business Media 
 *** 
+#### Fanghänel (2005): 
+Transaction Processing on Mobile Devices - Real-Life Challenges and Solutions, Karlsruhe: Gesellschaft für Informatik
+*** 
 #### Seitz (2011):
 Augmented Reality im Marketing, Theoretische Fundierung und empirischer Vergleich zu anderen Marketinginstrumenten, o.O.: GRIN Verlag   
 ***
