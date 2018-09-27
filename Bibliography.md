@@ -212,6 +212,9 @@ and Communication Engineering, Vol. 5, Issue 3, March 2017, Access-Date: Septemb
 #### Simonsen, Nils (2016): 
 [Entwicklung eines Funktionsumfangs für Augmented Reality Führungen in Hochschulbibliotheken](https://serwiss.bib.hs-hannover.de/frontdoor/deliver/index/docId/960/file/124667_Simonsen_BA_01.pdf), Access-Date: August 30th 2018
 ***
+#### Siltanen, Sanni (2012): 
+[Theory and applications of marker based augmented reality](https://www.researchgate.net/publication/235741850_Theory_and_applications_of_marker_based_augmented_reality), Access-Date: August 30th 2018
+***
 #### Smiley, Suzanne (2016): 
 [Active RFID vs. Passive RFID: What’s the difference](https://blog.atlasrfidstore.com/active-rfid-vs-passive-rfid), Access-Date: August 30th 2018
 ***
