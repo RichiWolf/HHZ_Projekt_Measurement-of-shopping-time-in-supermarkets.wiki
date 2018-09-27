@@ -119,8 +119,9 @@ Wissenswertes zur RFID]( https://www.euroid.com/ueber-euroid/wissenswertes-zur-r
 [Vergleich von Systemen zur Positionsbestimmung und Navigation in Gebäuden](http://geodaesie.info/system/files/privat/zfv_2006_1_Retscher_Kistenich.pdf), n.a.
 ***
 
-#### Klose u.a. (2017): 
+#### Klose, Elisa Maria u.a. (2017): 
 [Augmented-Reality-Indoornavigation mit Datenbrillen](https://dl.gi.de/bitstream/handle/20.500.12116/3270/2017_MCI_355.pdf?sequence=1&isAllowed=y), Access Date: July 6th 2018
+***
 #### Knobloch, Slomczyk (2014): 
 [Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED-Beleuchtung](https://opus4.kobv.de/opus4-fhbrb/frontdoor/deliver/index/docId/853/file/140731_ELC_Paper_knobloch.pdf), Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED Beleuchtung. In 4. Elektronik lighting congress 2014 (pp. 1-4).
 ***
@@ -154,12 +155,14 @@ Wissenswertes zur RFID]( https://www.euroid.com/ueber-euroid/wissenswertes-zur-r
 #### Minter, Steffen (o.J.): 
 [Kosten-Nutzen-Analyse](https://wirtschaftslexikon.gabler.de/definition/kosten-nutzen-analyse-40767), Gabler Wirtschaftslexikon, Access Date: September 12th 2018
 ***
+#### Minter, Steffen (o.J.): 
+[Kosten-Nutzen-Analyse](https://wirtschaftslexikon.gabler.de/definition/kosten-nutzen-analyse-40767), Gabler Wirtschaftslexikon, Access Date: September 12th 2018
+***
+#### Neges, Herms-Matthias (2015): 
+[Smart Augmented Reality Lösung für die Indoor-Navigation und Instandhaltung](https://www.researchgate.net/publication/314964879_Smart_Augmented_Reality_Losung_fur_die_Indoor-Navigation_und_Instandhaltung), Access-Date: July 6th 2018
+***
 #### Noll, Josef (o.J.): 
 [Components of the RFID System](http://its-wiki.no/images/a/af/Components_of_the_RFID_System.pdf), Access Date: August 31st 2018
-***
-#### N.U. (2016): 
-[Esprit enhances the shopping experience with beacons] 
-(https://www.beaconinside.com/2017/04/10/esprit-beaconinside/), Access-Date: September 11th 2018
 ***
 #### N.U. (2015): 
 [Apps und Beacons für den Einzelhande]
