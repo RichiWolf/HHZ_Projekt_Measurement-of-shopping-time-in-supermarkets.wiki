@@ -44,6 +44,9 @@ Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH
 #### Bhut, Parmar, Mehta (2014): 
 [LI-FI Technology – A Visible Light Communication](http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=6255288A5C0AB35BCC7CB2B93EA7B93F?doi=10.1.1.673.5033&rep=rep1&type=pdf), International Journal of Engineering Development and Research, Access-Date: September 2nd 2018
 ***
+#### Boll, Susanne u.a. (2004): 
+[Mobile Application Development – now and then Towards a Handbook for User-Centered Mobile Application Design ](https://uol.de/fileadmin/user_upload/informatik/ag/medien/download/pubs/bolletal_BTW2005_MobileDB.pdf), Access-Date: August 30th 2018
+***
 #### Brumitt, Meyers, Krumm et al. (o. J.): 
 [EasyLiving: Technologies for Intelligent Environments ](https://courses.cs.washington.edu/courses/cse590es/00au/papers/brumitt2.pdf)
 ***
