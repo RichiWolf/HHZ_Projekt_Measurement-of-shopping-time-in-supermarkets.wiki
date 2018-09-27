@@ -46,7 +46,7 @@ Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH
 [Superdry to roll out RFID] (https://www.essentialretail.com/news/superdry-rfid/), Essential Retail, Access Date: September 9th 2018
 ***
 #### Bernau (2016): 
-[Funktionsweise, Nutzungsbeispiele und Risiken der Beacon Technologie] (https://www.expertenderit.de/blog/funktionsweise-nutzungsbeispiele-und-risiken-der-beacon-technologie), Access-Date: September 9th 2018
+[Funktionsweise, Nutzungsbeispiele und Risiken der Beacon Technologie](https://www.expertenderit.de/blog/funktionsweise-nutzungsbeispiele-und-risiken-der-beacon-technologie), Access-Date: September 9th 2018
 ***
 #### Bhut, Parmar, Mehta (2014): 
 [LI-FI Technology – A Visible Light Communication](http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=6255288A5C0AB35BCC7CB2B93EA7B93F?doi=10.1.1.673.5033&rep=rep1&type=pdf), International Journal of Engineering Development and Research, Access-Date: September 2nd 2018
@@ -88,8 +88,7 @@ Wissenswertes zur RFID]( https://www.euroid.com/ueber-euroid/wissenswertes-zur-r
 [Indoor Positioning Systems Based on Visible Light Communication: State of the Art](https://www.researchgate.net/publication/319258577_Indoor_Positioning_Systems_Based_on_Visible_Light_Communication_State_of_the_Art), IEEE Communications Surveys & Tutorials, Access-Date: September 9th 2018
 ***
 #### Fan, Sterling, Polonetsky (2014): 
-[Understanding Beacons - A Guide to Beacon Technologies]
-(https://fpf.org/wp-content/uploads/Guide_To_Beacons_Final.pdf) 
+[Understanding Beacons - A Guide to Beacon Technologies](https://fpf.org/wp-content/uploads/Guide_To_Beacons_Final.pdf),  Access-Date: September 9th 2018
 ***
 #### Fraunhofer-Institut a (2017): 
 [Fraunhofer HHI schließt Projekt „Installation von VLC-Technologie auf der Insel Mainau“ erfolgreich ab](https://www.hhi.fraunhofer.de/presse-medien/nachrichten/archiv/2017/2017/fraunhofer-hhi-schliesst-projekt-installation-von-vlc-technologie-auf-der-insel-mainau-erfolgreich-ab.html), Access-Date: June 23th 2018
@@ -104,8 +103,7 @@ Wissenswertes zur RFID]( https://www.euroid.com/ueber-euroid/wissenswertes-zur-r
 [Tracking mit Beacons oder RFID](https://www.infsoft.de/blog-de/articleid/61/tracking-mit-beacons-oder-rfid), infsoft GmbH, Access Date: September 9th 2018
 ***
 #### GSMA (2014): 
-[A Guide to Bluetooth Beacons]
-(https://www.gsma.com/digitalcommerce/wp-content/uploads/2013/10/A-guide-to-BLE-beacons-FINAL-18-Sept-14.pdf), Access-Date: September 9th 2018
+[A Guide to Bluetooth Beacons]((https://www.gsma.com/digitalcommerce/wp-content/uploads/2013/10/A-guide-to-BLE-beacons-FINAL-18-Sept-14.pdf), Access-Date: September 9th 2018
 ***
 #### Gu, Lo, Member, et. al. (2009): 
 [A Survey of Indoor Positioning Systems for Wireless Personal Networks] (https://www.csd.uoc.gr/~hy439/papers/gu2009pdf.pdf), Access-Date: September 9th 2018
@@ -184,8 +182,7 @@ Wissenswertes zur RFID]( https://www.euroid.com/ueber-euroid/wissenswertes-zur-r
 [nuReality](https://www.nubert.de/nureality-apps/441/), Access Date: August 31st 2018
 ***
 #### N.U. (2015): 
-[Apps und Beacons für den Einzelhande]
-(https://www.internetworld.de/e-commerce/beacon/apps-beacons-einzelhandel-1000805.html), Access-Date: September 11th 2018
+[Apps und Beacons für den Einzelhandel](https://www.internetworld.de/e-commerce/beacon/apps-beacons-einzelhandel-1000805.html), Access-Date: September 11th 2018
 ***
 #### Omanakuttan et al. (2015): 
 [Lifi: The Future Technology in Wireless Communication](https://www.ijareeie.com/upload/2015/april/44_8_LiFi.pdf), International Journal of Advanced Research in Electrical,
