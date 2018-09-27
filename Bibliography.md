@@ -216,3 +216,6 @@ and Communication Engineering, Vol. 5, Issue 3, March 2017, Access-Date: Septemb
 ***
 #### Zahrani (2018): 
 [New Trends in Wireless Communication: A Comparative Analysis and Study on Li-Fi and Wi-Fi Technology (Strength, Security, Privacy and the Future)](http://docsdrive.com/pdfs/knowledgia/ajaps/2018/1-8.pdf), College of Computer Science and Information Technology, King Faisal University, Al-Ahsa, Asian J. Applied Sci., 11 (1): 1-8, 2018, Access-Date: September 4th 2018
+***
+#### •	Ziegler Crossmedia Experts (n.d.): 
+[Crossmediaexperts](https://www.crossmediaexperts.de/augmented-reality.html), Access Date: August 30th 2018
