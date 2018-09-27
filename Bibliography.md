@@ -37,8 +37,7 @@ Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH
 [Augmented and Virtual Reality: the First Wave of 5G Killer Apps](https://www.qualcomm.com/media/documents/files/augmented-and-virtual-reality-the-first-wave-of-5g-killer-apps.pdf), Access Date: August 30th 2018
 ***
 #### Adzine (2016):
-[MOBILE - Österreich Ikea wirbt per Beacon-Netzwerk außerhalb der Stores]
-(https://www.adzine.de/2016/12/oesterreich-ikea-wirbt-per-beacon-netzwerk-ausserhalb-der-stores/), Access Date: Semptember 11th 2018
+[MOBILE - Österreich Ikea wirbt per Beacon-Netzwerk außerhalb der Stores](https://www.adzine.de/2016/12/oesterreich-ikea-wirbt-per-beacon-netzwerk-ausserhalb-der-stores), Access Date: Semptember 11th 2018
 ***
 #### Bade, Christian (2012): 
 [Untersuchungen zum Einsatz der Augmented Reality Technologie für Soll/Ist-Vergleiche von Betriebsmitteln in der Fertigungsplanung](https://d-nb.info/1053914377/34), Access Date: August 30th 2018
