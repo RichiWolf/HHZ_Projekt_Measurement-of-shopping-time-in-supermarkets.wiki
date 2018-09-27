@@ -52,6 +52,9 @@ Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH
 #### Boll, Susanne u.a. (2004): 
 [Mobile Application Development – now and then Towards a Handbook for User-Centered Mobile Application Design ](https://uol.de/fileadmin/user_upload/informatik/ag/medien/download/pubs/bolletal_BTW2005_MobileDB.pdf), Access-Date: August 30th 2018
 ***
+#### Boring, Sebastian (2015): 
+[Augmented and Virtual Reality for Mobile Devices](http://www.mmi.ifi.lmu.de/fileadmin/mimuc/hs_2005/12_AugmentedAndVirtualReality_SebastianBoring.pdf), Access-Date: August 30th 2018
+***
 #### Brumitt, Meyers, Krumm et al. (o. J.): 
 [EasyLiving: Technologies for Intelligent Environments ](https://courses.cs.washington.edu/courses/cse590es/00au/papers/brumitt2.pdf)
 ***
