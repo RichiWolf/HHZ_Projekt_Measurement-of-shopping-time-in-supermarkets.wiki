@@ -134,10 +134,10 @@ Indoor Positionsbestimmung: Ortungstechniken im Vergleich](https://www.industry-
 [RFID im Handel](https://www.reutlingen.ihk.de/fileadmin/user_upload/www.reutlingen.ihk.de/RFID.pdf), Industrie- und Handelskammer Reutlingen, Access Date: September 9th 2018
 ***
 #### infsoft (n.d.): 
-[Indoor Positionsbestimmung mit RFID] (https://www.indoornavigation.de/wiki/indoor-positionsbestimmung-mit-rfid-radio-frequency-identification, infsoft GmbH– smart connected locations, Access Date: August 27th September
+[Indoor Positionsbestimmung mit RFID](https://www.indoornavigation.de/wiki/indoor-positionsbestimmung-mit-rfid-radio-frequency-identification, infsoft GmbH– smart connected locations, Access Date: August 27th September
 ***
 #### Jemuel (2017): 
-[Everything you need to know about RFID] (https://turbofuture.com/industrial/What-is-RFID-technology-types-of-RFID-tags-RFID-reader-and-components), Turbo Future, Access Date: September 8th 2018
+[Everything you need to know about RFID](https://turbofuture.com/industrial/What-is-RFID-technology-types-of-RFID-tags-RFID-reader-and-components), Turbo Future, Access Date: September 8th 2018
 ***
 #### Kistenich, Retscher (2006): 
 [Vergleich von Systemen zur Positionsbestimmung und Navigation in Gebäuden](http://geodaesie.info/system/files/privat/zfv_2006_1_Retscher_Kistenich.pdf), n.a., Access Date: September 7th 2018
@@ -150,13 +150,13 @@ Indoor Positionsbestimmung: Ortungstechniken im Vergleich](https://www.industry-
 [Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED-Beleuchtung](https://opus4.kobv.de/opus4-fhbrb/frontdoor/deliver/index/docId/853/file/140731_ELC_Paper_knobloch.pdf), Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED Beleuchtung. In 4. Elektronik lighting congress 2014 (pp. 1-4), Access Date: July 8th 2018
 ***
 #### Koprek, Matthias (2018): 
-[](https://rfid-sicherheit.com/813-rfid-chip-rfid-tag.html), XTremeGN UG, Access Date: August 30th 2018
+[RFID Sicherheit](https://rfid-sicherheit.com/813-rfid-chip-rfid-tag.html), XTremeGN UG, Access Date: August 30th 2018
 ***
 #### Langer,  Vučić, Walewski (2011): 
 [Zusatzfunktionen und Mehrwertdienste mit LED-Beleuchtung: Visible-Light Communications ](https://www.researchgate.net/publication/280733402_Zusatzfunktionen_und_Mehrwertdienste_mit_LED-Beleuchtung_Visible-Light_Communications), Conference: Conference: VDI BERICHTE, Volume: 2127, München, Access Date: August 27th 2018
 ***
 #### Leopold, Reuter (2017): 
-[Kundenakzeptanz von Bluetooth-Beacons im Lebensmittelhandel ](https://dl.gi.de/handle/20.500.12116/3293), Access Date: September 10th 2018
+[Kundenakzeptanz von Bluetooth-Beacons im Lebensmittelhandel](https://dl.gi.de/handle/20.500.12116/3293), Access Date: September 10th 2018
 ***
 #### Lipps, Jakob (2016):
 [Radio Frequency Identification – RFID: „Das Internet der Dinge“](https://t3n.de/magazin/internet-dinge-radio-frequency-identification-rfid-219434/), t3n digital pioneers, yeebase media GmbH, Access Date: August 17th 2018
@@ -175,9 +175,6 @@ Indoor Positionsbestimmung: Ortungstechniken im Vergleich](https://www.industry-
 ***
 #### Mietzner, Vandenhouten, Schultz (2014): 
 [Neue Ansätze in der Indoor-Navigation – Echter Mehrwert für den stationären Handel?](https://www.researchgate.net/publication/273121255_Neue_Ansatze_in_der_Indoor-Navigation_-_Echter_Mehrwert_fur_den_stationaren_Handel), In Urbanes Leben—Urban Living—Forum GeoBau (Vol. 4, pp. 51-62), Access Date: June 30th 2018
-***
-#### Minter, Steffen (n.d.): 
-[Kosten-Nutzen-Analyse](https://wirtschaftslexikon.gabler.de/definition/kosten-nutzen-analyse-40767), Gabler Wirtschaftslexikon, Access Date: September 12th 2018
 ***
 #### Minter, Steffen (n.d.): 
 [Kosten-Nutzen-Analyse](https://wirtschaftslexikon.gabler.de/definition/kosten-nutzen-analyse-40767), Gabler Wirtschaftslexikon, Access Date: September 12th 2018
@@ -216,8 +213,7 @@ Ajay Kumar Garg Engineering College, Ghaziabad, Access Date: August 31st 2018
 and Communication Engineering, Vol. 5, Issue 3, March 2017, Access Date: September 4th 2018
 ***
 #### Schreiber, Andre (2018):
-[Zara stürzt sich auf Augmented Reality]
-(https://locationinsider.de/zara-stuerzt-sich-auf-augmented-reality/), 
+[Zara stürzt sich auf Augmented Reality](https://locationinsider.de/zara-stuerzt-sich-auf-augmented-reality/), 
 Location Insider - Digitalisierung des Handels, Treiß Media UG, Access Date: September 26th 2018
 ***
 #### Sharma, Raunak, Sanganal (n.d.): 
