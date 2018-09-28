@@ -146,7 +146,7 @@ Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH
 [Augmented-Reality-Indoornavigation mit Datenbrillen](https://dl.gi.de/bitstream/handle/20.500.12116/3270/2017_MCI_355.pdf?sequence=1&isAllowed=y), Access Date: July 6th 2018
 ***
 #### Knobloch, Slomczyk (2014): 
-[Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED-Beleuchtung](https://opus4.kobv.de/opus4-fhbrb/frontdoor/deliver/index/docId/853/file/140731_ELC_Paper_knobloch.pdf), Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED Beleuchtung. In 4. Elektronik lighting congress 2014 (pp. 1-4), Access Date: July 8th 2018
+[Pulsfrequenzmodulierte Visible Light Communication für vernetzte LED-Beleuchtung](https://opus4.kobv.de/opus4-fhbrb/frontdoor/deliver/index/docId/853/file/140731_ELC_Paper_knobloch.pdf), 4. Elektronik lighting congress 2014 (pp. 1-4), Access Date: July 8th 2018
 ***
 #### Koprek, Matthias (2018): 
 [RFID Sicherheit](https://rfid-sicherheit.com/813-rfid-chip-rfid-tag.html), XTremeGN UG, Access Date: August 30th 2018
