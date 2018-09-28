@@ -21,7 +21,7 @@ Transaction Processing on Mobile Devices - Real-Life Challenges and Solutions, K
 Augmented Reality im Marketing, Theoretische Fundierung und empirischer Vergleich zu anderen Marketinginstrumenten, n.p.: GRIN Verlag   
 ***
 #### Ting, S. L., et al.(2011):
-The Study on Using Passive RFID Tags for Indoor Positioning 
+The Study on Using Passive RFID Tags for Indoor Positioning, Hong Kong, Polytechnic University 
 ***
 #### Tönnis (2010):
 Augmented Reality, Einblick in die erweiterte Realität, Berlin/Heidelberg: Springer Verlag 
