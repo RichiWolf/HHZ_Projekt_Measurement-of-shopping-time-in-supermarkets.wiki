@@ -242,7 +242,7 @@ Location Insider - Digitalisierung des Handels, Treiß Media UG, Access Date: Se
 #### Tümler, Johannes (2009): 
 [Untersuchungen zu nutzerbezogenen und technischen Aspekten beim Einsatz mobiler Augmented Reality Systeme in industriellen Anwendungen](https://d-nb.info/999704648/34), Access Date: August 30th 2018
 ***
-#### XTremeGN UG(n.d.): 
+#### XTremeGN (n.d.): 
 [RFID Energieübertragung](https://www.rfid-grundlagen.de/energieversorgung.html), das RFID Informationsportal, Access Date: August 20th 2018
 ***
 #### Zahrani (2018): 
