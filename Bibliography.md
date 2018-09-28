@@ -82,7 +82,7 @@ Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH
 [Everything you need to know about RFID and your business: From implementation, to costs, to omnichannel and the future of RFID in retail.](https://sourcingjournal.com/wp-content/uploads/2014/05/RFID-report.pdf), Sourcing Journal, Access Date: September 12th 2018
 ***
 #### Donaubauer, Tobias (2017): 
-Indoor Positionsbestimmung: Ortungstechniken im Vergleich](https://www.industry-of-things.de/indoor-positionsbestimmung-ortungstechniken-im-vergleich-a-632311/), infsoft GmbH, Access Date: August 20th 2018
+[Indoor Positionsbestimmung: Ortungstechniken im Vergleich](https://www.industry-of-things.de/indoor-positionsbestimmung-ortungstechniken-im-vergleich-a-632311/), infsoft GmbH, Access Date: August 20th 2018
 ***
 #### Einspieler, Marko (2012): 
 [Augmented Reality (AR) – Der Einfluss von AR auf die Geokommunikation](http://othes.univie.ac.at/23923/1/2012-10-05_0500203.pdf), Access Date: August 30th 2018
@@ -97,8 +97,7 @@ Indoor Positionsbestimmung: Ortungstechniken im Vergleich](https://www.industry-
 [Understanding Beacons - A Guide to Beacon Technologies](https://fpf.org/wp-content/uploads/Guide_To_Beacons_Final.pdf),  Access Date: September 9th 2018
 ***
 #### Fleig, Jürgen (n.d.):
-[Einsatzmöglichkeiten: Ist RFID schon mehr als eine Spielwiese?]
-(https://www.business-wissen.de/artikel/einsatzmoeglichkeiten-ist-rfid-schon-mehr-als-eine-spielwiese/), b-wise GmbH, Business Wissen Information Service, Access Date: September 26th 2018
+[Einsatzmöglichkeiten: Ist RFID schon mehr als eine Spielwiese](https://www.business-wissen.de/artikel/einsatzmoeglichkeiten-ist-rfid-schon-mehr-als-eine-spielwiese/), b-wise GmbH, Business Wissen Information Service, Access Date: September 26th 2018
 ***
 #### Fraunhofer-Institut a (2017): 
 [Fraunhofer HHI schließt Projekt „Installation von VLC-Technologie auf der Insel Mainau“ erfolgreich ab](https://www.hhi.fraunhofer.de/presse-medien/nachrichten/archiv/2017/2017/fraunhofer-hhi-schliesst-projekt-installation-von-vlc-technologie-auf-der-insel-mainau-erfolgreich-ab.html), Access Date: June 23rd 2018
