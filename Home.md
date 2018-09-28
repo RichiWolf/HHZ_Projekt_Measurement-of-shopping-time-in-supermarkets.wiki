@@ -1,4 +1,4 @@
-Welcome to the documentation of the project "Measurement of shopping time in supermarkets"!
+**Welcome to the documentation of the project "Measurement of shopping time in supermarkets"!**
 
 <p>
 <img src= "https://github.com/RichiWolf/HHZ_Projekt_Einkaufszeit/blob/master/tr_2016_01_rep_future_store_aufmacher.jpg" width="50%"> 
