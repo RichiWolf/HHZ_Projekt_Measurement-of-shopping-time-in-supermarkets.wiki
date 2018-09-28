@@ -88,7 +88,7 @@ Indoor Positionsbestimmung: Ortungstechniken im Vergleich](https://www.industry-
 [Augmented Reality (AR) – Der Einfluss von AR auf die Geokommunikation](http://othes.univie.ac.at/23923/1/2012-10-05_0500203.pdf), Access Date: August 30th 2018
 ***
 #### EURO I.D. (n.d.): 
-Wissenswertes zur RFID]( https://www.euroid.com/ueber-euroid/wissenswertes-zur-rfid/wissenswertes-zur-aktiven-rfid-technik/), EURO I.D. Identifikationssysteme GmbH & Co. KG ; Access Date: August 20th 2018
+[Wissenswertes zur RFID]( https://www.euroid.com/ueber-euroid/wissenswertes-zur-rfid/wissenswertes-zur-aktiven-rfid-technik/), EURO I.D. Identifikationssysteme GmbH & Co. KG ; Access Date: August 20th 2018
 ***
 #### Fan, Li, Luo (2017): 
 [Indoor Positioning Systems Based on Visible Light Communication: State of the Art](https://www.researchgate.net/publication/319258577_Indoor_Positioning_Systems_Based_on_Visible_Light_Communication_State_of_the_Art), IEEE Communications Surveys & Tutorials, Access Date: September 9th 2018
