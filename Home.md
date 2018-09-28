@@ -4,8 +4,7 @@
 
 This project was brought to life by the annual project in cooporation with a retailer in the study programme "Services Computing" of the Herman-Hollerith-Zentrum (Hochschule Reutlingen). 
 
-<p>
-<p> <img src= "https://github.com/RichiWolf/HHZ_Projekt_Measurement-of-shopping-time-in-supermarkets/blob/master/Logo.png" width="45%">  
+<img src= "https://github.com/RichiWolf/HHZ_Projekt_Measurement-of-shopping-time-in-supermarkets/blob/master/Logo.png" width="45%">  <img src= "https://github.com/RichiWolf/HHZ_Projekt_Measurement-of-shopping-time-in-supermarkets/blob/master/2000px-HS_Reutlingen_Logo.svg.png" width="45%"> 
 
 
 ## Context
