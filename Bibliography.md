@@ -133,7 +133,7 @@ Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH
 [RFID im Handel](https://www.reutlingen.ihk.de/fileadmin/user_upload/www.reutlingen.ihk.de/RFID.pdf), Industrie- und Handelskammer Reutlingen, Access Date: September 9th 2018
 ***
 #### infsoft (n.d.): 
-[Indoor Positionsbestimmung mit RFID](https://www.indoornavigation.de/wiki/indoor-positionsbestimmung-mit-rfid-radio-frequency-identification, infsoft GmbH– smart connected locations, Access Date: August 27th September
+[Indoor Positionsbestimmung mit RFID](https://www.indoornavigation.de/wiki/indoor-positionsbestimmung-mit-rfid-radio-frequency-identification), infsoft GmbH– smart connected locations, Access Date: August 27th September
 ***
 #### Jemuel (2017): 
 [Everything you need to know about RFID](https://turbofuture.com/industrial/What-is-RFID-technology-types-of-RFID-tags-RFID-reader-and-components), Turbo Future, Access Date: September 8th 2018
@@ -219,7 +219,7 @@ Location Insider - Digitalisierung des Handels, Treiß Media UG, Access Date: Se
 [Li-Fi Technology Transmission of data through light](http://www.ijcta.com/documents/volumes/vol5issue1/ijcta2014050121.pdf), Int.J.Computer Technology & Applications,Vol 5 (1),150-154; Access Date: August 31st 2018
 ***
 #### Signify (2017): 
-[Neues, kundenfreundliches Einkaufserlebnis bei Edeka Paschmann durch Philips LED-Beleuchtung kombiniert mit Indoor-Positionierungstechnologie](https://www.signify.com/de-de/about/news/press-release-archive/2017/20170305-philips-led-beleuchtung-bei-edeka-paschmann)https://www.signify.com/de-de/about/news/press-release-archive/2017/20170305-philips-led-beleuchtung-bei-edeka-paschmann, Access Date: September 7th 2018
+[Neues, kundenfreundliches Einkaufserlebnis bei Edeka Paschmann durch Philips LED-Beleuchtung kombiniert mit Indoor-Positionierungstechnologie](https://www.signify.com/de-de/about/news/press-release-archive/2017/20170305-philips-led-beleuchtung-bei-edeka-paschmann), Access Date: September 7th 2018
 ***
 #### Simonsen, Nils (2016): 
 [Entwicklung eines Funktionsumfangs für Augmented Reality Führungen in Hochschulbibliotheken](https://serwiss.bib.hs-hannover.de/frontdoor/deliver/index/docId/960/file/124667_Simonsen_BA_01.pdf), Access Date: August 30th 2018
