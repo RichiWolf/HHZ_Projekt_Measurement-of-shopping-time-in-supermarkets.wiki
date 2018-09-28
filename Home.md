@@ -1,9 +1,12 @@
 **Welcome to the documentation of the project "Measurement of shopping time in supermarkets"!**
 
 <img src= "https://github.com/RichiWolf/HHZ_Projekt_Einkaufszeit/blob/master/tr_2016_01_rep_future_store_aufmacher.jpg" width="45%">
+
 <p>
 
 This project was brought to life by the annual project in cooporation with a retailer in the study programme "Services Computing" of the Herman-Hollerith-Zentrum (Hochschule Reutlingen). 
+
+<p>
 
 <img src= "https://github.com/RichiWolf/HHZ_Projekt_Measurement-of-shopping-time-in-supermarkets/blob/master/HHZ%20_%20logo%202.jpg" width="45%">     <img src= "https://github.com/RichiWolf/HHZ_Projekt_Measurement-of-shopping-time-in-supermarkets/blob/master/2000px-HS_Reutlingen_Logo.svg.png" width="45%"> 
 
