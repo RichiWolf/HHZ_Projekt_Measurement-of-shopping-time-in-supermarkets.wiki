@@ -4,8 +4,9 @@
 This project was brought to life by the annual project in cooporation with a retailer in the study programme "Services Computing" of the HHZ. 
 
 <p>
-<img src= "https://github.com/RichiWolf/HHZ_Projekt_Einkaufszeit/blob/master/tr_2016_01_rep_future_store_aufmacher.jpg" width="45%"> 
-<p> 
+<img src= "https://github.com/RichiWolf/HHZ_Projekt_Einkaufszeit/blob/master/tr_2016_01_rep_future_store_aufmacher.jpg" width="45%"> <img src= "https://github.com/RichiWolf/HHZ_Projekt_Einkaufszeit/blob/master/tr_2016_01_rep_future_store_aufmacher.jpg" width="45%"> 
+
+
 
 ## Context
 
