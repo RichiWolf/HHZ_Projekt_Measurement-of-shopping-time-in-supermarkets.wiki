@@ -99,6 +99,9 @@ Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH
 #### Fleig, Jürgen (n.d.):
 [Einsatzmöglichkeiten: Ist RFID schon mehr als eine Spielwiese](https://www.business-wissen.de/artikel/einsatzmoeglichkeiten-ist-rfid-schon-mehr-als-eine-spielwiese/), b-wise GmbH, Business Wissen Information Service, Access Date: September 26th 2018
 ***
+#### Frahm (n.d.):
+[LED Preise im Überblick](https://www.energie-sparhaus.de/strom-sparen/energiesparlampen/led-preise), Energie-Sparhaus
+***
 #### Fraunhofer-Institut a (2017): 
 [Fraunhofer HHI schließt Projekt „Installation von VLC-Technologie auf der Insel Mainau“ erfolgreich ab](https://www.hhi.fraunhofer.de/presse-medien/nachrichten/archiv/2017/2017/fraunhofer-hhi-schliesst-projekt-installation-von-vlc-technologie-auf-der-insel-mainau-erfolgreich-ab.html), Access Date: June 23rd 2018
 ***
