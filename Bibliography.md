@@ -84,6 +84,12 @@ Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH
 #### Donaubauer, Tobias (2017): 
 [Indoor Positionsbestimmung: Ortungstechniken im Vergleich](https://www.industry-of-things.de/indoor-positionsbestimmung-ortungstechniken-im-vergleich-a-632311/), infsoft GmbH, Access Date: August 20th 2018
 ***
+#### dpa (2013): 
+[Lebensmittel-Einkauf: Am Samstag wird es immer voller](https://www.focus.de/finanzen/recht/verbraucher-lebensmittel-einkauf-am-samstag-wird-es-immer-voller_aid_1040891.html), Access Date: August 26th 2018
+***
+#### Ebermann, Carolin (2017): 
+[Wie Gamification Kaufentscheidungen beeinflusst: Studiener-gebnisse zu Aktivierung, Emotionen und Kaufabsicht](https://www.usabilityblog.de/wie-gamification-kaufentscheidungen-beeinflusst/), Access Date: August 26th 2018
+***
 #### Einspieler, Marko (2012): 
 [Augmented Reality (AR) – Der Einfluss von AR auf die Geokommunikation](http://othes.univie.ac.at/23923/1/2012-10-05_0500203.pdf), Access Date: August 30th 2018
 ***
@@ -114,6 +120,9 @@ Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH
 #### Gaudlitz, Eva (2016): 
 [Tracking mit Beacons oder RFID](https://www.infsoft.de/blog-de/articleid/61/tracking-mit-beacons-oder-rfid), infsoft GmbH, Access Date: September 9th 2018
 ***
+#### Gerth, Steffen (2011):
+[Einkaufsverhalten von Senioren: Der Preis zählt wenig, das soziale Erleben viel](https://etailment.de/news/stories/Einkaufsverhalten-von-Senioren-Der-Preis-zaehlt-wenig-das-soziale-Erleben-viel--12849), Access Date: August 26th 2018
+***
 #### GSMA (2014): 
 [A Guide to Bluetooth Beacons](https://www.gsma.com/digitalcommerce/wp-content/uploads/2013/10/A-guide-to-BLE-beacons-FINAL-18-Sept-14.pdf), Access Date: September 9th 2018
 ***
@@ -136,10 +145,16 @@ Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH
 [RFID im Handel](https://www.reutlingen.ihk.de/fileadmin/user_upload/www.reutlingen.ihk.de/RFID.pdf), Industrie- und Handelskammer Reutlingen, Access Date: September 9th 2018
 ***
 #### infsoft (n.d.): 
-[Indoor Positionsbestimmung mit RFID](https://www.indoornavigation.de/wiki/indoor-positionsbestimmung-mit-rfid-radio-frequency-identification), infsoft GmbH– smart connected locations, Access Date: August 27th September
+[Indoor Positionsbestimmung mit RFID](https://www.indoornavigation.de/wiki/indoor-positionsbestimmung-mit-rfid-radio-frequency-identification), infsoft GmbH– smart connected locations, Access Date: August 27th 2018
+***
+#### Janson, Matthias (2018): 
+[Einkaufsverhalten, Auf Schnäppchenjagd](https://de.statista.com/infografik/13655/sonderangebote-beim-kleidungskauf/),  Access Date: August 27th 2018
 ***
 #### Jemuel (2017): 
 [Everything you need to know about RFID](https://turbofuture.com/industrial/What-is-RFID-technology-types-of-RFID-tags-RFID-reader-and-components), Turbo Future, Access Date: September 8th 2018
+***
+#### Kahle, Christian (2016):
+[Senioren-Handy? - Die Alten sind längst beim Smartphone gelandet](https://winfuture.de/news,92218.html), Access Date: August 27th 2018
 ***
 #### Kistenich, Retscher (2006): 
 [Vergleich von Systemen zur Positionsbestimmung und Navigation in Gebäuden](http://geodaesie.info/system/files/privat/zfv_2006_1_Retscher_Kistenich.pdf), n.a., Access Date: September 7th 2018
@@ -175,6 +190,9 @@ Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH
 #### Mannel, Michael (n.d.): 
 [RFID erfolgreich im Unternehmen einführen](https://www.aisci.de/out/whitepaper/pdf/Whitepaper-RFID.pdf), AISCI IDENT GmbH, Access Date: September 12th 2018
 ***
+#### mbe (2016):
+[Immer mehr Kunden nutzen ihr Smartphone beim Lebensmit-tel-Einkauf](https://www.focus.de/finanzen/videos/preise-vergleichen-immer-mehr-kunden-nutzen-ihr-smartphone-beim-lebensmittel-einkauf_id_5186394.html), Access Date: September 27th 2018
+***
 #### Mietzner, Vandenhouten, Schultz (2014): 
 [Neue Ansätze in der Indoor-Navigation – Echter Mehrwert für den stationären Handel?](https://www.researchgate.net/publication/273121255_Neue_Ansatze_in_der_Indoor-Navigation_-_Echter_Mehrwert_fur_den_stationaren_Handel), In Urbanes Leben—Urban Living—Forum GeoBau (Vol. 4, pp. 51-62), Access Date: June 30th 2018
 ***
@@ -183,6 +201,9 @@ Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH
 ***
 #### Neges, Herms-Matthias (2015): 
 [Smart Augmented Reality Lösung für die Indoor-Navigation und Instandhaltung](https://www.researchgate.net/publication/314964879_Smart_Augmented_Reality_Losung_fur_die_Indoor-Navigation_und_Instandhaltung), Access Date: July 6th 2018
+***
+#### Nielsen (2016): 
+[Studie: So kaufen die Deutschen Lebensmittel ein](https://www.slogans.de/magazine.php?Op=Article&Id=962), Access Date: September 26th 2018
 ***
 #### Noll, Josef (n.d.): 
 [Components of the RFID System](http://its-wiki.no/images/a/af/Components_of_the_RFID_System.pdf), Access Date: August 31st 2018
