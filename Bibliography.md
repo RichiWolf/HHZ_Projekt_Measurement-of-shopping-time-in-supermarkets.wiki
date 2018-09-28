@@ -46,7 +46,7 @@ Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH
 [Overview of RFID-Based Indoor Positioning Technology](https://pdfs.semanticscholar.org/bc61/b9527b2901dcfa4683483373c24ee5a2a642.pdf), RMIT University, Australia, Access Date: September 9th 2018
 ***
 #### Baldwin, Caroline (2018): 
-[Superdry to roll out RFID] (https://www.essentialretail.com/news/superdry-rfid/), Essential Retail, Access Date: September 9th 2018
+[Superdry to roll out RFID](https://www.essentialretail.com/news/superdry-rfid/), Essential Retail, Access Date: September 9th 2018
 ***
 #### Baulig, Christian (2014):
 [Nutzen und Potentiale von RFID als Nachfolgetechnologie des Barcodes](https://kola.opus.hbz-nrw.de/opus45-kola/frontdoor/deliver/index/docId/886/file/BA_Baulig_Nutzen_und_Potentiale_von_RFID_als_Nachfolgetechnologie_des_Barcodes.pdf), Universität Koblenz, Access Date: August 30th 2018
