@@ -234,7 +234,7 @@ and Communication Engineering, Vol. 5, Issue 3, March 2017, Access Date: Septemb
 Location Insider - Digitalisierung des Handels, Treiß Media UG, Access Date: September 26th 2018
 *** 
 #### Seitz (2011):
-[Augmented Reality im Marketing](https://books.google.de/books?id=ocBQDgAAQBAJ&printsec=frontcover&dq=augmented+reality+in+marketing&hl=de&sa=X&ved=0ahUKEwjg4OqQk_DeAhVBsKQKHSJVCLIQ6AEILzAB#v=snippet&q=app&f=false), Theoretische Fundierung und empirischer Vergleich zu anderen Marketinginstrumenten, n.p.: GRIN Verlag, Access Date: September 4th 2018
+[Augmented Reality im Marketing](https://books.google.de/books?id=ocBQDgAAQBAJ&printsec=frontcover&dq=augmented+reality+in+marketing&hl=de&sa=X&ved=0ahUKEwjg4OqQk_DeAhVBsKQKHSJVCLIQ6AEILzAB#v=onepage&q&f=false), Theoretische Fundierung und empirischer Vergleich zu anderen Marketinginstrumenten, n.p.: GRIN Verlag, Access Date: September 4th 2018
 ***
 #### Sharma, Raunak, Sanganal (n.d.): 
 [Li-Fi Technology Transmission of data through light](http://www.ijcta.com/documents/volumes/vol5issue1/ijcta2014050121.pdf), Int.J.Computer Technology & Applications,Vol 5 (1),150-154; Access Date: August 31st 2018
