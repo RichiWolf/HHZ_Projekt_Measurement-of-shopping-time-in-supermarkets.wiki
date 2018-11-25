@@ -270,7 +270,7 @@ Location Insider - Digitalisierung des Handels, Treiß Media UG, Access Date: Se
 [New Trends in Wireless Communication: A Comparative Analysis and Study on Li-Fi and Wi-Fi Technology (Strength, Security, Privacy and the Future)](http://docsdrive.com/pdfs/knowledgia/ajaps/2018/1-8.pdf), College of Computer Science and Information Technology, King Faisal University, Al-Ahsa, Asian J. Applied Sci., 11 (1): 1-8, 2018, Access Date: September 4th 2018
 *** 
 #### Zeilhofer-Ficker (2015):
-[Augmented Reality](https://books.google.de/books?id=J07EBgAAQBAJ&printsec=frontcover&dq=Zeilhofer-Ficker+augmented+reality&hl=de&sa=X&ved=0ahUKEwjDo_LekfDeAhVEjqQKHVajDFcQ6AEILDAA#v=onepage&q=interaktiv&f=false), München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH, Access Date: September 4th 2018
+[Augmented Reality](https://books.google.de/books?id=J07EBgAAQBAJ&printsec=frontcover&dq=Zeilhofer-Ficker+augmented+reality&hl=de&sa=X&ved=0ahUKEwjDo_LekfDeAhVEjqQKHVajDFcQ6AEILDAA#v=onepage&q&f=false), München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH, Access Date: September 4th 2018
 ***
 #### Ziegler Crossmedia Experts (n.d.): 
 [Crossmediaexperts](https://www.crossmediaexperts.de/augmented-reality.html), Access Date: August 30th 2018
