@@ -15,10 +15,7 @@ Dienstleistungen 4.0 - Konzepte - Methoden - Instrumente, Wiesbaden: Springer Ve
 Handbook of Augmented Reality, New York/Dordrecht/Heidelberg/London: Springer Science+Business Media 
 *** 
 #### Fanghänel (2005): 
-Transaction Processing on Mobile Devices - Real-Life Challenges and Solutions, Karlsruhe: Gesellschaft für Informatik
-*** 
-#### Seitz (2011):
-Augmented Reality im Marketing, Theoretische Fundierung und empirischer Vergleich zu anderen Marketinginstrumenten, n.p.: GRIN Verlag   
+Transaction Processing on Mobile Devices - Real-Life Challenges and Solutions, Karlsruhe: Gesellschaft für Informatik 
 ***
 #### Ting, S. L., et al.(2011):
 The Study on Using Passive RFID Tags for Indoor Positioning, Hong Kong, Polytechnic University 
@@ -235,6 +232,9 @@ and Communication Engineering, Vol. 5, Issue 3, March 2017, Access Date: Septemb
 #### Schreiber, Andre (2018):
 [Zara stürzt sich auf Augmented Reality](https://locationinsider.de/zara-stuerzt-sich-auf-augmented-reality/), 
 Location Insider - Digitalisierung des Handels, Treiß Media UG, Access Date: September 26th 2018
+*** 
+#### Seitz (2011):
+[Augmented Reality im Marketing](https://books.google.de/books?id=ocBQDgAAQBAJ&printsec=frontcover&dq=augmented+reality+in+marketing&hl=de&sa=X&ved=0ahUKEwjg4OqQk_DeAhVBsKQKHSJVCLIQ6AEILzAB#v=snippet&q=app&f=false), Theoretische Fundierung und empirischer Vergleich zu anderen Marketinginstrumenten, n.p.: GRIN Verlag, Access Date: September 4th 2018
 ***
 #### Sharma, Raunak, Sanganal (n.d.): 
 [Li-Fi Technology Transmission of data through light](http://www.ijcta.com/documents/volumes/vol5issue1/ijcta2014050121.pdf), Int.J.Computer Technology & Applications,Vol 5 (1),150-154; Access Date: August 31st 2018
@@ -270,7 +270,7 @@ Location Insider - Digitalisierung des Handels, Treiß Media UG, Access Date: Se
 [New Trends in Wireless Communication: A Comparative Analysis and Study on Li-Fi and Wi-Fi Technology (Strength, Security, Privacy and the Future)](http://docsdrive.com/pdfs/knowledgia/ajaps/2018/1-8.pdf), College of Computer Science and Information Technology, King Faisal University, Al-Ahsa, Asian J. Applied Sci., 11 (1): 1-8, 2018, Access Date: September 4th 2018
 *** 
 #### Zeilhofer-Ficker (2015):
-[Augmented Reality](https://books.google.de/books?id=J07EBgAAQBAJ&printsec=frontcover&dq=Zeilhofer-Ficker+augmented+reality&hl=de&sa=X&ved=0ahUKEwjDo_LekfDeAhVEjqQKHVajDFcQ6AEILDAA#v=onepage&q=interaktiv&f=false), München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH 
+[Augmented Reality](https://books.google.de/books?id=J07EBgAAQBAJ&printsec=frontcover&dq=Zeilhofer-Ficker+augmented+reality&hl=de&sa=X&ved=0ahUKEwjDo_LekfDeAhVEjqQKHVajDFcQ6AEILDAA#v=onepage&q=interaktiv&f=false), München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH, Access Date: September 4th 2018
 ***
 #### Ziegler Crossmedia Experts (n.d.): 
 [Crossmediaexperts](https://www.crossmediaexperts.de/augmented-reality.html), Access Date: August 30th 2018
