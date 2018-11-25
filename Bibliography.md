@@ -25,9 +25,6 @@ The Study on Using Passive RFID Tags for Indoor Positioning, Hong Kong, Polytech
 ***
 #### Tönnis (2010):
 Augmented Reality, Einblick in die erweiterte Realität, Berlin/Heidelberg: Springer Verlag 
-*** 
-#### Zeilhofer-Ficker (2015):
-Augmented Reality, München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH 
 
 ## Internet
 #### ABI Research (2017):
@@ -271,6 +268,9 @@ Location Insider - Digitalisierung des Handels, Treiß Media UG, Access Date: Se
 ***
 #### Zahrani (2018): 
 [New Trends in Wireless Communication: A Comparative Analysis and Study on Li-Fi and Wi-Fi Technology (Strength, Security, Privacy and the Future)](http://docsdrive.com/pdfs/knowledgia/ajaps/2018/1-8.pdf), College of Computer Science and Information Technology, King Faisal University, Al-Ahsa, Asian J. Applied Sci., 11 (1): 1-8, 2018, Access Date: September 4th 2018
+*** 
+#### Zeilhofer-Ficker (2015):
+[Augmented Reality](https://books.google.de/books?id=J07EBgAAQBAJ&printsec=frontcover&dq=Zeilhofer-Ficker+augmented+reality&hl=de&sa=X&ved=0ahUKEwjDo_LekfDeAhVEjqQKHVajDFcQ6AEILDAA#v=onepage&q=interaktiv&f=false), München: GBI-Genios Deutsche Wirtschaftsdatenbank GmbH 
 ***
 #### Ziegler Crossmedia Experts (n.d.): 
 [Crossmediaexperts](https://www.crossmediaexperts.de/augmented-reality.html), Access Date: August 30th 2018
