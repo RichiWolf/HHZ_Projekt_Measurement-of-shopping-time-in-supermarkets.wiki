@@ -40,7 +40,7 @@ Augmented Reality, Einblick in die erweiterte Realität, Berlin/Heidelberg: Spri
 [Superdry to roll out RFID](https://www.essentialretail.com/news/superdry-rfid/), Essential Retail, Access Date: September 9th 2018
 ***
 #### Barolli / Enokido (2018):
-[Innovative Mobile and Internet Services in Ubiquitous Computing](https://books.google.de/books?id=KA4rDwAAQBAJ&printsec=frontcover&dq=innovative+Mobile+and+Internet+Services+in+Ubiquitous+Computing&hl=de&sa=X&ved=0ahUKEwig-eD-m_DeAhVB_qQKHcTiAQYQ6AEILDAA#v=onepage&q=augmented&f=false), Proceedings of the 11th International Conference on Innovative Mobile and Internet Services (IMIS – 2017), Tokyo: Springer International Publishing AG, Access Date: September 9th 2018
+[Innovative Mobile and Internet Services in Ubiquitous Computing](https://books.google.de/books?id=KA4rDwAAQBAJ&printsec=frontcover&dq=innovative+Mobile+and+Internet+Services+in+Ubiquitous+Computing&hl=de&sa=X&ved=0ahUKEwig-eD-m_DeAhVB_qQKHcTiAQYQ6AEILDAA#v=onepage&q&f=false), Proceedings of the 11th International Conference on Innovative Mobile and Internet Services (IMIS – 2017), Tokyo: Springer International Publishing AG, Access Date: September 9th 2018
 ***
 #### Baulig, Christian (2014):
 [Nutzen und Potentiale von RFID als Nachfolgetechnologie des Barcodes](https://kola.opus.hbz-nrw.de/opus45-kola/frontdoor/deliver/index/docId/886/file/BA_Baulig_Nutzen_und_Potentiale_von_RFID_als_Nachfolgetechnologie_des_Barcodes.pdf), Universität Koblenz, Access Date: August 30th 2018
