@@ -21,7 +21,7 @@ The context is the measurement of the shopping time for optimal staffing of cash
 The goal is to create a concept/system for recording purchasing duration (incl. recording in sub-sections of purchasing), to create a model for processing and interpreting the measured data, as well as use cases for using the information obtained, incl. integration into the processes of a retailer.
 
 ## Methods
-The methods will be as follows: 
+The methods are as follows: 
 * Structured literature analysis
 * Preparation of possible use cases (business cases)
 * Selection of the required sensors
