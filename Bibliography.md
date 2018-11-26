@@ -1,12 +1,9 @@
 ## Literature
-#### Altpeter (2017):
-Akzeptanz von Beacons für Location-based Advertising. Eine empirische Analyse aus konsumentenorientierter Sicht, Wiesbaden: Springer Verlag
+
 *** 
-#### Bruhn (2017):
-Dienstleistungen 4.0 - Konzepte - Methoden - Instrumente, Wiesbaden: Springer Verlag
+
 ***
-#### Furth (2011): 
-Handbook of Augmented Reality, New York/Dordrecht/Heidelberg/London: Springer Science+Business Media 
+ 
 *** 
 #### Fanghänel (2005): 
 Transaction Processing on Mobile Devices - Real-Life Challenges and Solutions, Karlsruhe: Gesellschaft für Informatik 
@@ -23,6 +20,9 @@ Augmented Reality, Einblick in die erweiterte Realität, Berlin/Heidelberg: Spri
 ***
 #### Adzine (2016):
 [MOBILE - Österreich Ikea wirbt per Beacon-Netzwerk außerhalb der Stores](https://www.adzine.de/2016/12/oesterreich-ikea-wirbt-per-beacon-netzwerk-ausserhalb-der-stores), Access Date: Semptember 11th 2018
+***
+#### Altpeter (2017):
+Akzeptanz von Beacons für Location-based Advertising. Eine empirische Analyse aus konsumentenorientierter Sicht, Wiesbaden: Springer Verlag
 ***
 #### Arnon (2015): 
 Visible Light Communication: Cambridge University Press
@@ -56,6 +56,9 @@ Visible Light Communication: Cambridge University Press
 ***
 #### Boring, Sebastian (2015): 
 [Augmented and Virtual Reality for Mobile Devices](http://www.mmi.ifi.lmu.de/fileadmin/mimuc/hs_2005/12_AugmentedAndVirtualReality_SebastianBoring.pdf), Access Date: August 30th 2018
+***
+#### Bruhn (2017):
+Dienstleistungen 4.0 - Konzepte - Methoden - Instrumente, Wiesbaden: Springer Verlag
 ***
 #### Brumitt, Meyers, Krumm et al. (n.d.): 
 [EasyLiving: Technologies for Intelligent Environments ](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/12/huc2k-final.pdf), Second International Symposium on Handheld and Ubiqitous Computing, Bristol, UK, Access Date: August 30th 2018
@@ -110,6 +113,9 @@ Visible Light Communication: Cambridge University Press
 ***
 #### Fraunhofer-Institut c (2018): 
 [Aktuelle Projekte](https://www.hhi.fraunhofer.de/abteilungen/pn/forschungsgruppen/optische-metro-zugangs-und-inhausnetze/projekte.html), Access Date: June 23rd 2018
+***
+#### Furth (2011): 
+Handbook of Augmented Reality, New York/Dordrecht/Heidelberg/London: Springer Science+Business Media
 ***
 #### Gaudlitz, Eva (2016): 
 [Tracking mit Beacons oder RFID](https://www.infsoft.de/blog-de/articleid/61/tracking-mit-beacons-oder-rfid), infsoft GmbH, Access Date: September 9th 2018
