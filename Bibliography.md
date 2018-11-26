@@ -1,20 +1,3 @@
-## Literature
-
-*** 
-
-***
- 
-*** 
-#### Fanghänel (2005): 
-Transaction Processing on Mobile Devices - Real-Life Challenges and Solutions, Karlsruhe: Gesellschaft für Informatik 
-***
-#### Ting, S. L., et al.(2011):
-The Study on Using Passive RFID Tags for Indoor Positioning, Hong Kong, Polytechnic University 
-***
-#### Tönnis (2010):
-Augmented Reality, Einblick in die erweiterte Realität, Berlin/Heidelberg: Springer Verlag 
-
-## Internet
 #### ABI Research (2017):
 [Augmented and Virtual Reality: the First Wave of 5G Killer Apps](https://www.qualcomm.com/media/documents/files/augmented-and-virtual-reality-the-first-wave-of-5g-killer-apps.pdf), Access Date: August 30th 2018
 ***
@@ -99,6 +82,9 @@ Dienstleistungen 4.0 - Konzepte - Methoden - Instrumente, Wiesbaden: Springer Ve
 #### Fan, Sterling, Polonetsky (2014): 
 [Understanding Beacons - A Guide to Beacon Technologies](https://fpf.org/wp-content/uploads/Guide_To_Beacons_Final.pdf),  Access Date: September 9th 2018
 ***
+#### Fanghänel (2005): 
+Transaction Processing on Mobile Devices - Real-Life Challenges and Solutions, Karlsruhe: Gesellschaft für Informatik 
+***
 #### Fleig, Jürgen (n.d.):
 [Einsatzmöglichkeiten: Ist RFID schon mehr als eine Spielwiese](https://www.business-wissen.de/artikel/einsatzmoeglichkeiten-ist-rfid-schon-mehr-als-eine-spielwiese/), b-wise GmbH, Business Wissen Information Service, Access Date: September 26th 2018
 ***
@@ -159,7 +145,6 @@ Handbook of Augmented Reality, New York/Dordrecht/Heidelberg/London: Springer Sc
 #### Kistenich, Retscher (2006): 
 [Vergleich von Systemen zur Positionsbestimmung und Navigation in Gebäuden](http://geodaesie.info/system/files/privat/zfv_2006_1_Retscher_Kistenich.pdf), n.a., Access Date: September 7th 2018
 ***
-
 #### Klose, Elisa Maria et al. (2017): 
 [Augmented-Reality-Indoornavigation mit Datenbrillen](https://dl.gi.de/bitstream/handle/20.500.12116/3270/2017_MCI_355.pdf?sequence=1&isAllowed=y), Access Date: July 6th 2018
 ***
@@ -265,6 +250,12 @@ Location Insider - Digitalisierung des Handels, Treiß Media UG, Access Date: Se
 ***
 #### Swedberg, Claire b(2018): 
 [Superdry rolls out RFID across some UK , all US stores](https://www.designretailonline.com/news/industry/superdry-rolls-out-rfid-across-some-u-k-all-u-s-stores/), design:retail, Access Date: September 10th 2018
+***
+#### Ting, S. L., et al.(2011):
+The Study on Using Passive RFID Tags for Indoor Positioning, Hong Kong, Polytechnic University 
+***
+#### Tönnis (2010):
+Augmented Reality, Einblick in die erweiterte Realität, Berlin/Heidelberg: Springer Verlag 
 ***
 #### Tümler, Johannes (2009): 
 [Untersuchungen zu nutzerbezogenen und technischen Aspekten beim Einsatz mobiler Augmented Reality Systeme in industriellen Anwendungen](https://d-nb.info/999704648/34), Access Date: August 30th 2018
