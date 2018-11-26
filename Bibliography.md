@@ -1,9 +1,6 @@
 ## Literature
 #### Altpeter (2017):
 Akzeptanz von Beacons für Location-based Advertising. Eine empirische Analyse aus konsumentenorientierter Sicht, Wiesbaden: Springer Verlag
-***
-#### Arnon (2015): 
-Visible Light Communication: Cambridge University Press
 *** 
 #### Bruhn (2017):
 Dienstleistungen 4.0 - Konzepte - Methoden - Instrumente, Wiesbaden: Springer Verlag
@@ -26,6 +23,9 @@ Augmented Reality, Einblick in die erweiterte Realität, Berlin/Heidelberg: Spri
 ***
 #### Adzine (2016):
 [MOBILE - Österreich Ikea wirbt per Beacon-Netzwerk außerhalb der Stores](https://www.adzine.de/2016/12/oesterreich-ikea-wirbt-per-beacon-netzwerk-ausserhalb-der-stores), Access Date: Semptember 11th 2018
+***
+#### Arnon (2015): 
+Visible Light Communication: Cambridge University Press
 ***
 #### Bach, Christian (2015):
 [Kaufland testet digitale Preisschilder, Self-Scanning und Self-Paying](https://locationinsider.de/kaufland-testet-digitale-preisschilder-self-scanning-und-self-paying/), Location Insider - Digitalisierung des Handels, Treiß Media UG, Access Date: September 26th 2018
